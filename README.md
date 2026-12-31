@@ -1,5 +1,4 @@
 # PhysiqueUp (personal Android workout app, called Ironframe up to 2.0)
-The package stays `app.ironframe` and backups keep the "ironframe" marker. Changing either would break updates or old backups.
 
 ![Settings and Home](docs/screenshot.png)
 
