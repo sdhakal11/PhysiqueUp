@@ -1,0 +1,1625 @@
+[
+ {
+  "id": "barbell_back_squat",
+  "name": "Barbell Back Squat",
+  "aliases": [
+   "squat",
+   "squats",
+   "back squat",
+   "high bar squat",
+   "low bar squat"
+  ],
+  "group": "legs",
+  "equipment": "barbell",
+  "family": "squat",
+  "loadType": "external",
+  "bodyweightFraction": 0.88,
+  "muscles": {
+   "quads": 1.0,
+   "glute_max": 1.0,
+   "adductors": 0.7,
+   "lower_back": 0.3,
+   "glute_med": 0.2
+  },
+  "variationNote": "Trains quads, glutes and inner thighs together, and going deep grew glutes and inner thighs more than half squats, but it does almost nothing for hamstrings.",
+  "evidence": "strong",
+  "sources": [
+   "https://link.springer.com/doi/10.1007/s00421-019-04181-y",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10593473/",
+   "https://ebm.ufabc.edu.br/wp-content/uploads/2013/12/Leva-1996.pdf"
+  ]
+ },
+ {
+  "id": "seated_leg_curl",
+  "name": "Seated Leg Curl",
+  "aliases": [
+   "hamstring curl",
+   "hamstring curls",
+   "leg curl"
+  ],
+  "group": "legs",
+  "equipment": "machine",
+  "family": "leg_curl",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "hamstrings": 1.0
+  },
+  "variationNote": "Grew the hamstrings more than the lying version (14% vs 9%), because sitting keeps them stretched.",
+  "evidence": "strong",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7969179"
+  ]
+ },
+ {
+  "id": "lying_leg_curl",
+  "name": "Lying Leg Curl",
+  "aliases": [
+   "prone leg curl",
+   "hamstring curl"
+  ],
+  "group": "legs",
+  "equipment": "machine",
+  "family": "leg_curl",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "hamstrings": 0.75
+  },
+  "variationNote": "Still a good hamstring builder, but the seated version grew more in a direct comparison.",
+  "evidence": "strong",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7969179"
+  ]
+ },
+ {
+  "id": "hip_abduction_machine",
+  "name": "Hip Abduction Machine",
+  "aliases": [
+   "abductor",
+   "abductors",
+   "abductor machine",
+   "outer thigh machine"
+  ],
+  "group": "legs",
+  "equipment": "machine",
+  "family": "hip_abduction",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "glute_med": 1.0,
+   "glute_max": 0.3
+  },
+  "variationNote": "Isolates the side glutes, with some work for the upper part of the main glute.",
+  "evidence": "inferred",
+  "sources": [
+   "https://ro.ecu.edu.au/ecuworks2022-2026/9653",
+   "https://www.researchsquare.com/article/rs-8523653/latest"
+  ]
+ },
+ {
+  "id": "hip_adduction_machine",
+  "name": "Hip Adduction Machine",
+  "aliases": [
+   "adductor",
+   "adductors",
+   "adductor machine",
+   "inner thigh machine"
+  ],
+  "group": "legs",
+  "equipment": "machine",
+  "family": "hip_adduction",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "adductors": 1.0
+  },
+  "variationNote": "Isolates the inner thighs, which squats only train alongside bigger muscles.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9180184/",
+   "https://link.springer.com/doi/10.1007/s00421-019-04181-y"
+  ]
+ },
+ {
+  "id": "leg_extension",
+  "name": "Leg Extension",
+  "aliases": [
+   "leg extensions",
+   "knee extension",
+   "quad extension"
+  ],
+  "group": "legs",
+  "equipment": "machine",
+  "family": "leg_extension",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "quads": 1.0
+  },
+  "variationNote": "Best for the front-middle quad muscle (rectus femoris), which leg press barely grew, and leaning back may help it more.",
+  "evidence": "strong",
+  "sources": [
+   "https://www.fisiologiadelejercicio.com/wp-content/uploads/2026/02/hypertrophic_effects_of_single__versus_multi_joint.1002-1.pdf",
+   "https://sportrxiv.org/index.php/server/preprint/download/407/853",
+   "https://journal.hep.com.cn/josisae/EN/1160507816190468722"
+  ]
+ },
+ {
+  "id": "seated_calf_raise",
+  "name": "Seated Calf Raise",
+  "aliases": [
+   "calf raises",
+   "seated calf raises",
+   "soleus raise"
+  ],
+  "group": "legs",
+  "equipment": "machine",
+  "family": "calf_raise_seated",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "calves_soleus": 1.0,
+   "calves_gastroc": 0.1
+  },
+  "variationNote": "Trains the deep lower calf (soleus) but barely grows the visible upper calf, so pair it with a standing raise.",
+  "evidence": "strong",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753835"
+  ]
+ },
+ {
+  "id": "front_squat",
+  "name": "Front Squat",
+  "aliases": [
+   "barbell front squat"
+  ],
+  "group": "legs",
+  "equipment": "barbell",
+  "family": "squat",
+  "loadType": "external",
+  "bodyweightFraction": 0.88,
+  "muscles": {
+   "quads": 1.0,
+   "glute_max": 0.8,
+   "adductors": 0.6,
+   "lower_back": 0.3,
+   "glute_med": 0.2
+  },
+  "variationNote": "More upright than a back squat, with similar thigh growth from less weight.",
+  "evidence": "moderate",
+  "sources": [
+   "https://www.strongerbyscience.com/front-squats-new-study/",
+   "https://ebm.ufabc.edu.br/wp-content/uploads/2013/12/Leva-1996.pdf"
+  ]
+ },
+ {
+  "id": "smith_squat",
+  "name": "Smith Machine Squat",
+  "aliases": [
+   "smith back squat"
+  ],
+  "group": "legs",
+  "equipment": "smith",
+  "family": "squat",
+  "loadType": "external",
+  "bodyweightFraction": 0.88,
+  "muscles": {
+   "quads": 1.0,
+   "glute_max": 1.0,
+   "adductors": 0.7,
+   "lower_back": 0.2,
+   "glute_med": 0.15
+  },
+  "variationNote": "The fixed bar path needs less balance, and studies overall show free weights and machines grow muscle about equally.",
+  "evidence": "moderate",
+  "sources": [
+   "https://www.strengthlog.com/squat-vs-leg-extension/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426227/",
+   "https://ebm.ufabc.edu.br/wp-content/uploads/2013/12/Leva-1996.pdf"
+  ]
+ },
+ {
+  "id": "hack_squat",
+  "name": "Hack Squat Machine",
+  "aliases": [
+   "hack squat"
+  ],
+  "group": "legs",
+  "equipment": "machine",
+  "family": "squat",
+  "loadType": "external",
+  "bodyweightFraction": 0.6,
+  "muscles": {
+   "quads": 1.0,
+   "glute_max": 0.8,
+   "adductors": 0.5,
+   "glute_med": 0.15
+  },
+  "variationNote": "Back support takes load off the lower back so you can push the quads harder.",
+  "evidence": "inferred",
+  "sources": [
+   "https://www.fisiologiadelejercicio.com/wp-content/uploads/2026/02/hypertrophic_effects_of_single__versus_multi_joint.1002-1.pdf",
+   "https://link.springer.com/doi/10.1007/s00421-019-04181-y",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426227/"
+  ]
+ },
+ {
+  "id": "belt_squat",
+  "name": "Belt Squat",
+  "aliases": [],
+  "group": "legs",
+  "equipment": "machine",
+  "family": "squat",
+  "loadType": "external",
+  "bodyweightFraction": 0.88,
+  "muscles": {
+   "quads": 1.0,
+   "glute_max": 0.9,
+   "adductors": 0.6,
+   "glute_med": 0.2
+  },
+  "variationNote": "Loads the hips instead of the spine, which spares the lower back.",
+  "evidence": "inferred",
+  "sources": [
+   "https://link.springer.com/doi/10.1007/s00421-019-04181-y",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426227/",
+   "https://ebm.ufabc.edu.br/wp-content/uploads/2013/12/Leva-1996.pdf"
+  ]
+ },
+ {
+  "id": "goblet_squat",
+  "name": "Goblet Squat",
+  "aliases": [
+   "dumbbell squat",
+   "dumbbell goblet squat"
+  ],
+  "group": "legs",
+  "equipment": "dumbbell",
+  "family": "squat",
+  "loadType": "external",
+  "bodyweightFraction": 0.88,
+  "muscles": {
+   "quads": 1.0,
+   "glute_max": 0.8,
+   "adductors": 0.6,
+   "lower_back": 0.2,
+   "glute_med": 0.2,
+   "forearms": 0.1
+  },
+  "variationNote": "Easy to learn and go deep with, but holding the dumbbell limits how heavy you can go.",
+  "evidence": "inferred",
+  "sources": [
+   "https://link.springer.com/doi/10.1007/s00421-019-04181-y",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426227/",
+   "https://ebm.ufabc.edu.br/wp-content/uploads/2013/12/Leva-1996.pdf"
+  ]
+ },
+ {
+  "id": "dumbbell_squat",
+  "name": "Dumbbell Squat (at sides)",
+  "aliases": [
+   "db squat"
+  ],
+  "group": "legs",
+  "equipment": "dumbbell",
+  "family": "squat",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.88,
+  "muscles": {
+   "quads": 1.0,
+   "glute_max": 0.9,
+   "adductors": 0.6,
+   "lower_back": 0.2,
+   "glute_med": 0.2,
+   "forearms": 0.3
+  },
+  "variationNote": "No rack needed and easier on the back, but grip often gives out before the legs do.",
+  "evidence": "inferred",
+  "sources": [
+   "https://link.springer.com/doi/10.1007/s00421-019-04181-y",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426227/",
+   "https://ebm.ufabc.edu.br/wp-content/uploads/2013/12/Leva-1996.pdf"
+  ]
+ },
+ {
+  "id": "bodyweight_squat",
+  "name": "Bodyweight Squat",
+  "aliases": [
+   "air squat"
+  ],
+  "group": "legs",
+  "equipment": "bodyweight",
+  "family": "squat",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.88,
+  "muscles": {
+   "quads": 1.0,
+   "glute_max": 0.8,
+   "adductors": 0.6,
+   "glute_med": 0.2
+  },
+  "variationNote": "Good for starting out or for high reps at home, but you outgrow the load quickly.",
+  "evidence": "inferred",
+  "sources": [
+   "https://link.springer.com/doi/10.1007/s00421-019-04181-y",
+   "https://ebm.ufabc.edu.br/wp-content/uploads/2013/12/Leva-1996.pdf"
+  ]
+ },
+ {
+  "id": "leg_press",
+  "name": "Leg Press",
+  "aliases": [
+   "45 degree leg press",
+   "sled leg press",
+   "machine leg press"
+  ],
+  "group": "legs",
+  "equipment": "machine",
+  "family": "leg_press",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "quads": 1.0,
+   "glute_max": 1.0,
+   "adductors": 0.5,
+   "hamstrings": 0.15,
+   "glute_med": 0.2
+  },
+  "variationNote": "Grew the glutes and most of the quads without loading the back, but missed the front-middle quad (rectus femoris).",
+  "evidence": "strong",
+  "sources": [
+   "https://www.fisiologiadelejercicio.com/wp-content/uploads/2026/02/hypertrophic_effects_of_single__versus_multi_joint.1002-1.pdf",
+   "https://journal.hep.com.cn/josisae/EN/1160507816190468722"
+  ]
+ },
+ {
+  "id": "single_leg_press",
+  "name": "Single-Leg Press",
+  "aliases": [
+   "one leg press",
+   "unilateral leg press"
+  ],
+  "group": "legs",
+  "equipment": "machine",
+  "family": "leg_press",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "quads": 1.0,
+   "glute_max": 1.0,
+   "adductors": 0.5,
+   "hamstrings": 0.15,
+   "glute_med": 0.25
+  },
+  "variationNote": "Works one leg at a time, so a weaker side can't hide, and the main leg press growth study trained legs this way.",
+  "evidence": "strong",
+  "sources": [
+   "https://www.fisiologiadelejercicio.com/wp-content/uploads/2026/02/hypertrophic_effects_of_single__versus_multi_joint.1002-1.pdf"
+  ]
+ },
+ {
+  "id": "single_leg_extension",
+  "name": "Single-Leg Extension",
+  "aliases": [
+   "one leg extension"
+  ],
+  "group": "legs",
+  "equipment": "machine",
+  "family": "leg_extension",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "quads": 1.0
+  },
+  "variationNote": "Same muscle as the normal leg extension, one side at a time to even out differences.",
+  "evidence": "strong",
+  "sources": [
+   "https://www.fisiologiadelejercicio.com/wp-content/uploads/2026/02/hypertrophic_effects_of_single__versus_multi_joint.1002-1.pdf",
+   "https://sportrxiv.org/index.php/server/preprint/download/407/853"
+  ]
+ },
+ {
+  "id": "bulgarian_split_squat",
+  "name": "Dumbbell Bulgarian Split Squat",
+  "aliases": [
+   "rear foot elevated split squat",
+   "bulgarians"
+  ],
+  "group": "legs",
+  "equipment": "dumbbell",
+  "family": "split_squat",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.8,
+  "muscles": {
+   "quads": 1.0,
+   "glute_max": 0.9,
+   "adductors": 0.6,
+   "glute_med": 0.4,
+   "forearms": 0.2
+  },
+  "variationNote": "Puts most of the load on one leg, so light dumbbells go a long way.",
+  "evidence": "moderate",
+  "sources": [
+   "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1786733/full",
+   "https://eprints.leedsbeckett.ac.uk/id/eprint/6750",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7039033"
+  ]
+ },
+ {
+  "id": "barbell_bulgarian_split_squat",
+  "name": "Barbell Bulgarian Split Squat",
+  "aliases": [],
+  "group": "legs",
+  "equipment": "barbell",
+  "family": "split_squat",
+  "loadType": "external",
+  "bodyweightFraction": 0.8,
+  "muscles": {
+   "quads": 1.0,
+   "glute_max": 0.9,
+   "adductors": 0.6,
+   "glute_med": 0.4,
+   "lower_back": 0.2
+  },
+  "variationNote": "Can be loaded heavier than dumbbells since grip isn't a limit, but it is harder to balance.",
+  "evidence": "moderate",
+  "sources": [
+   "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1786733/full",
+   "https://eprints.leedsbeckett.ac.uk/id/eprint/6750",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7039033"
+  ]
+ },
+ {
+  "id": "smith_split_squat",
+  "name": "Smith Machine Split Squat",
+  "aliases": [
+   "smith bulgarian split squat"
+  ],
+  "group": "legs",
+  "equipment": "smith",
+  "family": "split_squat",
+  "loadType": "external",
+  "bodyweightFraction": 0.75,
+  "muscles": {
+   "quads": 1.0,
+   "glute_max": 0.9,
+   "adductors": 0.6,
+   "glute_med": 0.25
+  },
+  "variationNote": "The fixed bar removes most of the balance work so the legs can be pushed closer to their limit.",
+  "evidence": "inferred",
+  "sources": [
+   "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1786733/full",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426227/"
+  ]
+ },
+ {
+  "id": "dumbbell_split_squat",
+  "name": "Dumbbell Split Squat",
+  "aliases": [
+   "static lunge"
+  ],
+  "group": "legs",
+  "equipment": "dumbbell",
+  "family": "split_squat",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.7,
+  "muscles": {
+   "quads": 1.0,
+   "glute_max": 0.9,
+   "adductors": 0.6,
+   "glute_med": 0.4,
+   "forearms": 0.2
+  },
+  "variationNote": "More stable than the Bulgarian version, but the back leg helps more.",
+  "evidence": "inferred",
+  "sources": [
+   "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1786733/full",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7039033"
+  ]
+ },
+ {
+  "id": "dumbbell_lunge",
+  "name": "Dumbbell Lunge",
+  "aliases": [
+   "lunges",
+   "walking lunge",
+   "forward lunge"
+  ],
+  "group": "legs",
+  "equipment": "dumbbell",
+  "family": "lunge",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.75,
+  "muscles": {
+   "quads": 1.0,
+   "glute_max": 0.9,
+   "adductors": 0.6,
+   "glute_med": 0.4,
+   "forearms": 0.2
+  },
+  "variationNote": "Adds balance and side-glute work with little weight on the back.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7039033",
+   "https://link.springer.com/doi/10.1007/s00421-019-04181-y"
+  ]
+ },
+ {
+  "id": "barbell_lunge",
+  "name": "Barbell Lunge",
+  "aliases": [
+   "barbell walking lunge"
+  ],
+  "group": "legs",
+  "equipment": "barbell",
+  "family": "lunge",
+  "loadType": "external",
+  "bodyweightFraction": 0.75,
+  "muscles": {
+   "quads": 1.0,
+   "glute_max": 0.9,
+   "adductors": 0.6,
+   "glute_med": 0.4,
+   "lower_back": 0.2
+  },
+  "variationNote": "Allows more weight than dumbbells, but it is harder to balance.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7039033",
+   "https://link.springer.com/doi/10.1007/s00421-019-04181-y"
+  ]
+ },
+ {
+  "id": "reverse_lunge",
+  "name": "Dumbbell Reverse Lunge",
+  "aliases": [
+   "step back lunge"
+  ],
+  "group": "legs",
+  "equipment": "dumbbell",
+  "family": "lunge",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.75,
+  "muscles": {
+   "quads": 1.0,
+   "glute_max": 0.9,
+   "adductors": 0.6,
+   "glute_med": 0.4,
+   "forearms": 0.2
+  },
+  "variationNote": "Stepping back is easier to control than stepping forward.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7039033",
+   "https://link.springer.com/doi/10.1007/s00421-019-04181-y"
+  ]
+ },
+ {
+  "id": "bodyweight_lunge",
+  "name": "Bodyweight Lunge",
+  "aliases": [],
+  "group": "legs",
+  "equipment": "bodyweight",
+  "family": "lunge",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.75,
+  "muscles": {
+   "quads": 1.0,
+   "glute_max": 0.9,
+   "adductors": 0.6,
+   "glute_med": 0.4
+  },
+  "variationNote": "Needs no equipment, but gets easy fast.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7039033",
+   "https://link.springer.com/doi/10.1007/s00421-019-04181-y"
+  ]
+ },
+ {
+  "id": "dumbbell_step_up",
+  "name": "Dumbbell Step-Up",
+  "aliases": [
+   "step up",
+   "box step up"
+  ],
+  "group": "legs",
+  "equipment": "dumbbell",
+  "family": "step_up",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.9,
+  "muscles": {
+   "quads": 1.0,
+   "glute_max": 0.9,
+   "adductors": 0.6,
+   "glute_med": 0.4,
+   "forearms": 0.2
+  },
+  "variationNote": "High glute activity in muscle-signal studies, though growth has not been tested.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7039033"
+  ]
+ },
+ {
+  "id": "barbell_hip_thrust",
+  "name": "Barbell Hip Thrust",
+  "aliases": [
+   "hip thrust",
+   "glute bridge barbell"
+  ],
+  "group": "legs",
+  "equipment": "barbell",
+  "family": "hip_thrust",
+  "loadType": "external",
+  "bodyweightFraction": 0.4,
+  "muscles": {
+   "glute_max": 1.0,
+   "hamstrings": 0.25,
+   "adductors": 0.25,
+   "quads": 0.25
+  },
+  "variationNote": "Grew the glutes about as much as squats with much less thigh growth, so it targets glutes.",
+  "evidence": "strong",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10593473/"
+  ]
+ },
+ {
+  "id": "machine_hip_thrust",
+  "name": "Machine Hip Thrust",
+  "aliases": [
+   "glute drive",
+   "hip thrust machine"
+  ],
+  "group": "legs",
+  "equipment": "machine",
+  "family": "hip_thrust",
+  "loadType": "external",
+  "bodyweightFraction": 0.4,
+  "muscles": {
+   "glute_max": 1.0,
+   "hamstrings": 0.25,
+   "adductors": 0.25,
+   "quads": 0.25
+  },
+  "variationNote": "Same glute focus as the barbell version and quicker to set up.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10593473/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426227/"
+  ]
+ },
+ {
+  "id": "smith_hip_thrust",
+  "name": "Smith Machine Hip Thrust",
+  "aliases": [],
+  "group": "legs",
+  "equipment": "smith",
+  "family": "hip_thrust",
+  "loadType": "external",
+  "bodyweightFraction": 0.4,
+  "muscles": {
+   "glute_max": 1.0,
+   "hamstrings": 0.25,
+   "adductors": 0.25,
+   "quads": 0.25
+  },
+  "variationNote": "The guided bar keeps the weight steady on your hips.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10593473/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426227/"
+  ]
+ },
+ {
+  "id": "dumbbell_hip_thrust",
+  "name": "Dumbbell Hip Thrust",
+  "aliases": [
+   "dumbbell glute bridge"
+  ],
+  "group": "legs",
+  "equipment": "dumbbell",
+  "family": "hip_thrust",
+  "loadType": "external",
+  "bodyweightFraction": 0.4,
+  "muscles": {
+   "glute_max": 1.0,
+   "hamstrings": 0.25,
+   "adductors": 0.25,
+   "quads": 0.25
+  },
+  "variationNote": "Simple to do at home, but one dumbbell gets too light for most people.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10593473/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426227/"
+  ]
+ },
+ {
+  "id": "glute_bridge",
+  "name": "Bodyweight Glute Bridge",
+  "aliases": [
+   "bridge"
+  ],
+  "group": "legs",
+  "equipment": "bodyweight",
+  "family": "hip_thrust",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.4,
+  "muscles": {
+   "glute_max": 0.8,
+   "hamstrings": 0.25,
+   "adductors": 0.2
+  },
+  "variationNote": "A no-equipment start for glutes with a shorter range than the hip thrust.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10593473/"
+  ]
+ },
+ {
+  "id": "cable_glute_kickback",
+  "name": "Cable Glute Kickback",
+  "aliases": [
+   "glute kickback",
+   "cable hip extension"
+  ],
+  "group": "legs",
+  "equipment": "cable",
+  "family": "glute_kickback",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "glute_max": 1.0,
+   "glute_med": 0.4,
+   "hamstrings": 0.25
+  },
+  "variationNote": "Trains one glute at a time, and hip extension like this grew the lower glute most.",
+  "evidence": "moderate",
+  "sources": [
+   "https://ro.ecu.edu.au/ecuworks2022-2026/9653"
+  ]
+ },
+ {
+  "id": "machine_glute_kickback",
+  "name": "Machine Glute Kickback",
+  "aliases": [
+   "glute kickback machine"
+  ],
+  "group": "legs",
+  "equipment": "machine",
+  "family": "glute_kickback",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "glute_max": 1.0,
+   "glute_med": 0.4,
+   "hamstrings": 0.25
+  },
+  "variationNote": "More stable than the cable, so it is easier to add weight.",
+  "evidence": "inferred",
+  "sources": [
+   "https://ro.ecu.edu.au/ecuworks2022-2026/9653",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426227/"
+  ]
+ },
+ {
+  "id": "cable_pull_through",
+  "name": "Cable Pull-Through",
+  "aliases": [],
+  "group": "legs",
+  "equipment": "cable",
+  "family": "pull_through",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "glute_max": 1.0,
+   "hamstrings": 0.6,
+   "adductors": 0.3,
+   "lower_back": 0.3
+  },
+  "variationNote": "A lighter hip hinge that is easy on the back.",
+  "evidence": "inferred",
+  "sources": [
+   "https://ro.ecu.edu.au/ecuworks2022-2026/9653",
+   "https://digitalcommons.memphis.edu/facpubs/9934"
+  ]
+ },
+ {
+  "id": "cable_hip_abduction",
+  "name": "Cable Hip Abduction",
+  "aliases": [
+   "standing abduction",
+   "cable abductor"
+  ],
+  "group": "legs",
+  "equipment": "cable",
+  "family": "hip_abduction",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "glute_med": 1.0,
+   "glute_max": 0.5
+  },
+  "variationNote": "The abduction exercise with measured growth: side glutes grew about 4% and the main glute about 5%, mostly its upper part.",
+  "evidence": "moderate",
+  "sources": [
+   "https://ro.ecu.edu.au/ecuworks2022-2026/9653"
+  ]
+ },
+ {
+  "id": "cable_hip_adduction",
+  "name": "Cable Hip Adduction",
+  "aliases": [
+   "standing adduction"
+  ],
+  "group": "legs",
+  "equipment": "cable",
+  "family": "hip_adduction",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "adductors": 1.0
+  },
+  "variationNote": "Trains one inner thigh at a time, but needs more balance than the machine.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9180184/"
+  ]
+ },
+ {
+  "id": "copenhagen_raise",
+  "name": "Copenhagen Adduction Raise",
+  "aliases": [
+   "copenhagen plank"
+  ],
+  "group": "legs",
+  "equipment": "bodyweight",
+  "family": "hip_adduction",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.5,
+  "muscles": {
+   "adductors": 1.0,
+   "obliques": 0.4
+  },
+  "variationNote": "Grew an inner-thigh muscle by about 18% in one study with no machine, though a small second study found no extra growth.",
+  "evidence": "moderate",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9180184/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8701296"
+  ]
+ },
+ {
+  "id": "standing_leg_curl",
+  "name": "Standing Leg Curl",
+  "aliases": [
+   "single leg curl"
+  ],
+  "group": "legs",
+  "equipment": "machine",
+  "family": "leg_curl",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "hamstrings": 0.75
+  },
+  "variationNote": "Trains one leg at a time with the hip straight, so it is scored like the lying curl.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7969179"
+  ]
+ },
+ {
+  "id": "dumbbell_leg_curl",
+  "name": "Dumbbell Leg Curl",
+  "aliases": [],
+  "group": "legs",
+  "equipment": "dumbbell",
+  "family": "leg_curl",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "hamstrings": 0.7
+  },
+  "variationNote": "Works without a machine, but the load drops off near the top.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7969179",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426227/"
+  ]
+ },
+ {
+  "id": "cable_leg_curl",
+  "name": "Cable Leg Curl",
+  "aliases": [],
+  "group": "legs",
+  "equipment": "cable",
+  "family": "leg_curl",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "hamstrings": 0.75
+  },
+  "variationNote": "Keeps steady tension on one leg at a time when no curl machine is free.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7969179",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426227/"
+  ]
+ },
+ {
+  "id": "nordic_curl",
+  "name": "Nordic Curl",
+  "aliases": [
+   "nordic hamstring curl"
+  ],
+  "group": "legs",
+  "equipment": "bodyweight",
+  "family": "leg_curl",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.88,
+  "muscles": {
+   "hamstrings": 0.8
+  },
+  "variationNote": "Very hard with no weights, and grows the inner and short hamstrings more than the long outer one.",
+  "evidence": "strong",
+  "sources": [
+   "https://eprints.whiterose.ac.uk/id/eprint/226448/1/hamstrings_hypertrophy_is_specific_to_the_training.4.pdf",
+   "https://ebm.ufabc.edu.br/wp-content/uploads/2013/12/Leva-1996.pdf"
+  ]
+ },
+ {
+  "id": "glute_ham_raise",
+  "name": "Glute-Ham Raise",
+  "aliases": [
+   "ghr"
+  ],
+  "group": "legs",
+  "equipment": "bodyweight",
+  "family": "leg_curl",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.88,
+  "muscles": {
+   "hamstrings": 1.0,
+   "glute_max": 0.3,
+   "lower_back": 0.2
+  },
+  "variationNote": "Among the highest hamstring activity in one muscle-signal study, though growth has not been tested.",
+  "evidence": "inferred",
+  "sources": [
+   "https://digitalcommons.memphis.edu/facpubs/9934",
+   "https://eprints.whiterose.ac.uk/id/eprint/226448/1/hamstrings_hypertrophy_is_specific_to_the_training.4.pdf"
+  ]
+ },
+ {
+  "id": "machine_standing_calf_raise",
+  "name": "Standing Calf Raise Machine",
+  "aliases": [
+   "standing calf raise",
+   "calf raise"
+  ],
+  "group": "legs",
+  "equipment": "machine",
+  "family": "calf_raise_standing",
+  "loadType": "external",
+  "bodyweightFraction": 0.97,
+  "muscles": {
+   "calves_gastroc": 1.0,
+   "calves_soleus": 0.75
+  },
+  "variationNote": "Grew the visible upper calf far more than the seated version (9 to 12% vs about 1%), and the soleus about the same.",
+  "evidence": "strong",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753835"
+  ]
+ },
+ {
+  "id": "smith_calf_raise",
+  "name": "Smith Machine Calf Raise",
+  "aliases": [],
+  "group": "legs",
+  "equipment": "smith",
+  "family": "calf_raise_standing",
+  "loadType": "external",
+  "bodyweightFraction": 0.97,
+  "muscles": {
+   "calves_gastroc": 1.0,
+   "calves_soleus": 0.75
+  },
+  "variationNote": "Easy to load heavy, and a step under your toes lets you stretch fully.",
+  "evidence": "strong",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12375417/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753835"
+  ]
+ },
+ {
+  "id": "barbell_calf_raise",
+  "name": "Barbell Calf Raise",
+  "aliases": [],
+  "group": "legs",
+  "equipment": "barbell",
+  "family": "calf_raise_standing",
+  "loadType": "external",
+  "bodyweightFraction": 0.97,
+  "muscles": {
+   "calves_gastroc": 1.0,
+   "calves_soleus": 0.75
+  },
+  "variationNote": "Needs no machine, but balance limits the weight.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753835",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426227/"
+  ]
+ },
+ {
+  "id": "dumbbell_calf_raise",
+  "name": "Dumbbell Calf Raise",
+  "aliases": [
+   "single leg calf raise"
+  ],
+  "group": "legs",
+  "equipment": "dumbbell",
+  "family": "calf_raise_standing",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.97,
+  "muscles": {
+   "calves_gastroc": 1.0,
+   "calves_soleus": 0.75,
+   "forearms": 0.1
+  },
+  "variationNote": "Works at home and suits one leg at a time while you hold on for balance.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753835",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426227/"
+  ]
+ },
+ {
+  "id": "bodyweight_calf_raise",
+  "name": "Bodyweight Calf Raise",
+  "aliases": [],
+  "group": "legs",
+  "equipment": "bodyweight",
+  "family": "calf_raise_standing",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.97,
+  "muscles": {
+   "calves_gastroc": 1.0,
+   "calves_soleus": 0.75
+  },
+  "variationNote": "Can be done anywhere, but you will need one leg or many reps to keep it hard.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753835"
+  ]
+ },
+ {
+  "id": "leg_press_calf_raise",
+  "name": "Leg Press Calf Raise",
+  "aliases": [
+   "calf press"
+  ],
+  "group": "legs",
+  "equipment": "machine",
+  "family": "calf_raise_standing",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "calves_gastroc": 1.0,
+   "calves_soleus": 0.75
+  },
+  "variationNote": "Straight legs hit the upper calf without loading the back, and reps in the stretched bottom half grew it most.",
+  "evidence": "strong",
+  "sources": [
+   "https://read.qxmd.com/read/37015016/greater-gastrocnemius-muscle-hypertrophy-after-partial-range-of-motion-training-performed-at-long-muscle-lengths"
+  ]
+ },
+ {
+  "id": "dumbbell_seated_calf_raise",
+  "name": "Dumbbell Seated Calf Raise",
+  "aliases": [],
+  "group": "legs",
+  "equipment": "dumbbell",
+  "family": "calf_raise_seated",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "calves_soleus": 1.0,
+   "calves_gastroc": 0.1
+  },
+  "variationNote": "Same soleus focus as the machine, with the dumbbell resting on your knees.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753835",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426227/"
+  ]
+ },
+ {
+  "id": "crunch",
+  "name": "Crunch",
+  "aliases": [
+   "crunches",
+   "ab crunch"
+  ],
+  "group": "core",
+  "equipment": "bodyweight",
+  "family": "crunch",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.3,
+  "muscles": {
+   "abs": 1.0,
+   "obliques": 0.4
+  },
+  "variationNote": "The basic ab exercise, best once you can add weight or reps.",
+  "evidence": "inferred",
+  "sources": [
+   "https://www.stmarys.ac.uk/document-library/pdfs/emg-of-trunk-exercises-and-implications.pdf",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10824285/"
+  ]
+ },
+ {
+  "id": "cable_crunch",
+  "name": "Cable Crunch",
+  "aliases": [
+   "kneeling cable crunch"
+  ],
+  "group": "core",
+  "equipment": "cable",
+  "family": "crunch",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "abs": 1.0,
+   "obliques": 0.4
+  },
+  "variationNote": "Easy to add weight in small steps, which floor crunches lack.",
+  "evidence": "inferred",
+  "sources": [
+   "https://www.stmarys.ac.uk/document-library/pdfs/emg-of-trunk-exercises-and-implications.pdf"
+  ]
+ },
+ {
+  "id": "machine_crunch",
+  "name": "Machine Crunch",
+  "aliases": [
+   "ab machine",
+   "ab crunch machine"
+  ],
+  "group": "core",
+  "equipment": "machine",
+  "family": "crunch",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "abs": 1.0,
+   "obliques": 0.35
+  },
+  "variationNote": "Stable and easy to load, with a little less side-ab work.",
+  "evidence": "inferred",
+  "sources": [
+   "https://www.stmarys.ac.uk/document-library/pdfs/emg-of-trunk-exercises-and-implications.pdf",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426227/"
+  ]
+ },
+ {
+  "id": "dumbbell_crunch",
+  "name": "Dumbbell Crunch",
+  "aliases": [
+   "weighted crunch"
+  ],
+  "group": "core",
+  "equipment": "dumbbell",
+  "family": "crunch",
+  "loadType": "external",
+  "bodyweightFraction": 0.3,
+  "muscles": {
+   "abs": 1.0,
+   "obliques": 0.4
+  },
+  "variationNote": "A floor crunch made harder by holding a dumbbell on your chest.",
+  "evidence": "inferred",
+  "sources": [
+   "https://www.stmarys.ac.uk/document-library/pdfs/emg-of-trunk-exercises-and-implications.pdf"
+  ]
+ },
+ {
+  "id": "sit_up",
+  "name": "Sit-Up",
+  "aliases": [
+   "situp",
+   "sit ups"
+  ],
+  "group": "core",
+  "equipment": "bodyweight",
+  "family": "sit_up",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.5,
+  "muscles": {
+   "abs": 0.9,
+   "obliques": 0.4
+  },
+  "variationNote": "Moves more of your body than a crunch, but the hip muscles share the work.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10824285/",
+   "https://www.stmarys.ac.uk/document-library/pdfs/emg-of-trunk-exercises-and-implications.pdf"
+  ]
+ },
+ {
+  "id": "decline_sit_up",
+  "name": "Decline Sit-Up",
+  "aliases": [
+   "decline crunch"
+  ],
+  "group": "core",
+  "equipment": "bodyweight",
+  "family": "sit_up",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.55,
+  "muscles": {
+   "abs": 1.0,
+   "obliques": 0.4
+  },
+  "variationNote": "The slope makes each rep harder than a flat sit-up.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10824285/",
+   "https://www.stmarys.ac.uk/document-library/pdfs/emg-of-trunk-exercises-and-implications.pdf"
+  ]
+ },
+ {
+  "id": "bicycle_crunch",
+  "name": "Bicycle Crunch",
+  "aliases": [
+   "bicycles"
+  ],
+  "group": "core",
+  "equipment": "bodyweight",
+  "family": "crunch",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.3,
+  "muscles": {
+   "abs": 1.0,
+   "obliques": 0.8
+  },
+  "variationNote": "The twist adds side-ab work, and it scored high for both in a muscle-signal test.",
+  "evidence": "inferred",
+  "sources": [
+   "https://www.acefitness.org/getfit/studies/BestWorstAbExercises.pdf"
+  ]
+ },
+ {
+  "id": "reverse_crunch",
+  "name": "Reverse Crunch",
+  "aliases": [],
+  "group": "core",
+  "equipment": "bodyweight",
+  "family": "leg_raise",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.35,
+  "muscles": {
+   "abs": 0.9,
+   "obliques": 0.6
+  },
+  "variationNote": "Curls the hips up instead of the shoulders, with more side-ab work than a crunch.",
+  "evidence": "inferred",
+  "sources": [
+   "https://www.acefitness.org/getfit/studies/BestWorstAbExercises.pdf",
+   "https://scholars.csus.edu/esploro/outputs/journalArticle/Electromyographic-Analysis-of-Traditional-and-Nontraditional/99257847129401671"
+  ]
+ },
+ {
+  "id": "hanging_knee_raise",
+  "name": "Hanging Knee Raise",
+  "aliases": [
+   "hanging knee up"
+  ],
+  "group": "core",
+  "equipment": "bodyweight",
+  "family": "leg_raise",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.35,
+  "muscles": {
+   "abs": 1.0,
+   "obliques": 0.7,
+   "forearms": 0.25
+  },
+  "variationNote": "Ranked among the most demanding ab moves in a muscle-signal study, but grip can limit it.",
+  "evidence": "inferred",
+  "sources": [
+   "https://scholars.csus.edu/esploro/outputs/journalArticle/Electromyographic-Analysis-of-Traditional-and-Nontraditional/99257847129401671"
+  ]
+ },
+ {
+  "id": "hanging_leg_raise",
+  "name": "Hanging Leg Raise",
+  "aliases": [
+   "leg raises",
+   "toes to bar"
+  ],
+  "group": "core",
+  "equipment": "bodyweight",
+  "family": "leg_raise",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.4,
+  "muscles": {
+   "abs": 1.0,
+   "obliques": 0.7,
+   "forearms": 0.25
+  },
+  "variationNote": "Straight legs make it harder than the knee raise.",
+  "evidence": "inferred",
+  "sources": [
+   "https://scholars.csus.edu/esploro/outputs/journalArticle/Electromyographic-Analysis-of-Traditional-and-Nontraditional/99257847129401671"
+  ]
+ },
+ {
+  "id": "captains_chair_leg_raise",
+  "name": "Captain's Chair Leg Raise",
+  "aliases": [
+   "captains chair knee raise",
+   "roman chair leg raise"
+  ],
+  "group": "core",
+  "equipment": "bodyweight",
+  "family": "leg_raise",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.4,
+  "muscles": {
+   "abs": 0.9,
+   "obliques": 0.8
+  },
+  "variationNote": "Forearm pads remove the grip limit of hanging raises.",
+  "evidence": "inferred",
+  "sources": [
+   "https://www.acefitness.org/getfit/studies/BestWorstAbExercises.pdf"
+  ]
+ },
+ {
+  "id": "lying_leg_raise",
+  "name": "Lying Leg Raise",
+  "aliases": [
+   "floor leg raise"
+  ],
+  "group": "core",
+  "equipment": "bodyweight",
+  "family": "leg_raise",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.4,
+  "muscles": {
+   "abs": 0.6,
+   "obliques": 0.4
+  },
+  "variationNote": "Easier than hanging, and it worked the abs less than crunches in one scan study.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10824285/"
+  ]
+ },
+ {
+  "id": "ab_wheel_rollout",
+  "name": "Ab Wheel Rollout",
+  "aliases": [
+   "ab roller",
+   "ab rollout"
+  ],
+  "group": "core",
+  "equipment": "bodyweight",
+  "family": "rollout",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.6,
+  "muscles": {
+   "abs": 1.0,
+   "obliques": 0.6,
+   "lats": 0.2
+  },
+  "variationNote": "Wheel-style training grew the abs in a 10-week study where planks and push-ups did not.",
+  "evidence": "moderate",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226075",
+   "https://www.stmarys.ac.uk/document-library/pdfs/emg-of-trunk-exercises-and-implications.pdf"
+  ]
+ },
+ {
+  "id": "plank",
+  "name": "Plank",
+  "aliases": [
+   "front plank",
+   "hover"
+  ],
+  "group": "core",
+  "equipment": "bodyweight",
+  "family": "plank",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.6,
+  "muscles": {
+   "abs": 0.4,
+   "obliques": 0.5
+  },
+  "variationNote": "Good for steadiness, but plank and push-up training didn't grow the front abs in one study.",
+  "evidence": "moderate",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226075",
+   "https://www.acefitness.org/getfit/studies/BestWorstAbExercises.pdf"
+  ]
+ },
+ {
+  "id": "side_plank",
+  "name": "Side Plank",
+  "aliases": [
+   "side bridge"
+  ],
+  "group": "core",
+  "equipment": "bodyweight",
+  "family": "plank",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.6,
+  "muscles": {
+   "obliques": 0.7,
+   "abs": 0.2,
+   "glute_med": 0.3
+  },
+  "variationNote": "Shifts the work from the front abs to the sides.",
+  "evidence": "inferred",
+  "sources": [
+   "https://www.stmarys.ac.uk/document-library/pdfs/emg-of-trunk-exercises-and-implications.pdf"
+  ]
+ },
+ {
+  "id": "russian_twist",
+  "name": "Dumbbell Russian Twist",
+  "aliases": [
+   "russian twist"
+  ],
+  "group": "core",
+  "equipment": "dumbbell",
+  "family": "rotation",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "obliques": 0.8,
+   "abs": 0.5
+  },
+  "variationNote": "Works rotation with just one dumbbell, but the hard part of each rep is short.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4628648/table/tab2",
+   "https://www.acefitness.org/getfit/studies/BestWorstAbExercises.pdf"
+  ]
+ },
+ {
+  "id": "cable_woodchop",
+  "name": "Cable Woodchop",
+  "aliases": [
+   "wood chop",
+   "cable rotation",
+   "cable twist"
+  ],
+  "group": "core",
+  "equipment": "cable",
+  "family": "rotation",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "obliques": 1.0,
+   "abs": 0.25
+  },
+  "variationNote": "Keeps steady tension through the twist and is easy to load.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4628648/table/tab2"
+  ]
+ },
+ {
+  "id": "machine_torso_rotation",
+  "name": "Machine Torso Rotation",
+  "aliases": [
+   "rotary torso"
+  ],
+  "group": "core",
+  "equipment": "machine",
+  "family": "rotation",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "obliques": 1.0,
+   "abs": 0.2
+  },
+  "variationNote": "Isolates the twist and gave more side-ab signal than a band on one side.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4628648/table/tab2"
+  ]
+ },
+ {
+  "id": "pallof_press",
+  "name": "Pallof Press",
+  "aliases": [
+   "anti rotation press"
+  ],
+  "group": "core",
+  "equipment": "cable",
+  "family": "rotation",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "obliques": 0.6,
+   "abs": 0.2
+  },
+  "variationNote": "You resist the twist instead of making it, which is easier on the back.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4628648/table/tab2"
+  ]
+ },
+ {
+  "id": "dumbbell_side_bend",
+  "name": "Dumbbell Side Bend",
+  "aliases": [
+   "side bend"
+  ],
+  "group": "core",
+  "equipment": "dumbbell",
+  "family": "side_bend",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "obliques": 1.0,
+   "abs": 0.2,
+   "lower_back": 0.25,
+   "forearms": 0.25
+  },
+  "variationNote": "Direct side-ab work that is easy to load heavier over time.",
+  "evidence": "inferred",
+  "sources": [
+   "https://www.stmarys.ac.uk/document-library/pdfs/emg-of-trunk-exercises-and-implications.pdf"
+  ]
+ },
+ {
+  "id": "cable_side_bend",
+  "name": "Cable Side Bend",
+  "aliases": [],
+  "group": "core",
+  "equipment": "cable",
+  "family": "side_bend",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "obliques": 1.0,
+   "abs": 0.2,
+   "lower_back": 0.25,
+   "forearms": 0.2
+  },
+  "variationNote": "Keeps tension on at the top, where the dumbbell version goes light.",
+  "evidence": "inferred",
+  "sources": [
+   "https://www.stmarys.ac.uk/document-library/pdfs/emg-of-trunk-exercises-and-implications.pdf"
+  ]
+ },
+ {
+  "id": "dead_bug",
+  "name": "Dead Bug",
+  "aliases": [
+   "deadbug"
+  ],
+  "group": "core",
+  "equipment": "bodyweight",
+  "family": "dead_bug",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.2,
+  "muscles": {
+   "abs": 0.4,
+   "obliques": 0.4
+  },
+  "variationNote": "A gentle control exercise that is good for learning to brace.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226075"
+  ]
+ }
+]

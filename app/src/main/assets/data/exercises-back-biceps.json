@@ -1,0 +1,1627 @@
+[
+ {
+  "id": "lat_pulldown",
+  "name": "Lat Pulldown (Wide or Medium Grip)",
+  "aliases": [
+   "lat pull down",
+   "pulldown",
+   "wide grip pulldown"
+  ],
+  "group": "back",
+  "equipment": "cable",
+  "family": "vertical_pull",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "lats": 1.0,
+   "upper_back": 0.5,
+   "biceps": 0.5,
+   "brachialis": 0.5,
+   "delt_rear": 0.25,
+   "forearms": 0.25
+  },
+  "variationNote": "Trains the pull-up pattern at any weight; changing grip width barely changes lat activity.",
+  "evidence": "moderate",
+  "sources": [
+   "https://www.mdpi.com/2072-6643/8/6/331",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC449729",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4592763",
+   "https://www.pubmed.gov/24662157/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12452428/"
+  ]
+ },
+ {
+  "id": "close_grip_lat_pulldown",
+  "name": "Close-Grip Lat Pulldown (Neutral)",
+  "aliases": [
+   "v-bar pulldown",
+   "neutral grip pulldown"
+  ],
+  "group": "back",
+  "equipment": "cable",
+  "family": "vertical_pull",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "lats": 1.0,
+   "upper_back": 0.5,
+   "biceps": 0.5,
+   "brachialis": 0.5,
+   "delt_rear": 0.25,
+   "forearms": 0.25
+  },
+  "variationNote": "Trains the lats about as well as a wide grip, so use whichever feels better on your shoulders.",
+  "evidence": "moderate",
+  "sources": [
+   "https://www.pubmed.gov/24662157/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12452428/"
+  ]
+ },
+ {
+  "id": "underhand_lat_pulldown",
+  "name": "Underhand Lat Pulldown",
+  "aliases": [
+   "reverse grip pulldown",
+   "supinated pulldown"
+  ],
+  "group": "back",
+  "equipment": "cable",
+  "family": "vertical_pull",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "lats": 1.0,
+   "upper_back": 0.5,
+   "biceps": 0.5,
+   "brachialis": 0.5,
+   "delt_rear": 0.25,
+   "forearms": 0.25
+  },
+  "variationNote": "Similar to the overhand version; the extra biceps work people expect is small in studies.",
+  "evidence": "moderate",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC449729"
+  ]
+ },
+ {
+  "id": "single_arm_lat_pulldown",
+  "name": "Single-Arm Cable Pulldown (Back)",
+  "aliases": [
+   "one arm lat pulldown"
+  ],
+  "group": "back",
+  "equipment": "cable",
+  "family": "vertical_pull",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "lats": 1.0,
+   "upper_back": 0.5,
+   "biceps": 0.5,
+   "brachialis": 0.5,
+   "delt_rear": 0.25,
+   "forearms": 0.25
+  },
+  "variationNote": "Lets you even out a weaker side. This is the back version, not the triceps pushdown.",
+  "evidence": "inferred",
+  "sources": []
+ },
+ {
+  "id": "machine_lat_pulldown",
+  "name": "Plate-Loaded Lat Pulldown Machine",
+  "aliases": [
+   "hammer strength pulldown"
+  ],
+  "group": "back",
+  "equipment": "machine",
+  "family": "vertical_pull",
+  "loadType": "per_side",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "lats": 1.0,
+   "upper_back": 0.5,
+   "biceps": 0.5,
+   "brachialis": 0.5,
+   "delt_rear": 0.25,
+   "forearms": 0.25
+  },
+  "variationNote": "Fixed path that is easy to push hard on, and each side works on its own.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC449729"
+  ]
+ },
+ {
+  "id": "pull_up",
+  "name": "Pull-Up",
+  "aliases": [
+   "pullup",
+   "overhand pull-up"
+  ],
+  "group": "back",
+  "equipment": "bodyweight",
+  "family": "vertical_pull",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.95,
+  "muscles": {
+   "lats": 1.0,
+   "upper_back": 0.5,
+   "delt_rear": 0.5,
+   "biceps": 0.5,
+   "brachialis": 0.5,
+   "forearms": 0.25
+  },
+  "variationNote": "You lift nearly your whole body, so it stays hard without a machine. Enter only added weight.",
+  "evidence": "moderate",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5548150",
+   "https://minds.wisc.edu/server/api/core/bitstreams/fbcbc957-be96-4dd5-8358-1cfb6e570f13/content"
+  ]
+ },
+ {
+  "id": "chin_up",
+  "name": "Chin-Up",
+  "aliases": [
+   "chinup",
+   "underhand pull-up"
+  ],
+  "group": "back",
+  "equipment": "bodyweight",
+  "family": "vertical_pull",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.95,
+  "muscles": {
+   "lats": 1.0,
+   "upper_back": 0.5,
+   "biceps": 0.5,
+   "brachialis": 0.5,
+   "delt_rear": 0.25,
+   "forearms": 0.25
+  },
+  "variationNote": "Underhand pull-up that many people find easier to start with. Enter only added weight.",
+  "evidence": "moderate",
+  "sources": [
+   "https://minds.wisc.edu/server/api/core/bitstreams/fbcbc957-be96-4dd5-8358-1cfb6e570f13/content"
+  ]
+ },
+ {
+  "id": "assisted_pull_up",
+  "name": "Assisted Pull-Up Machine",
+  "aliases": [
+   "assisted chin-up"
+  ],
+  "group": "back",
+  "equipment": "machine",
+  "family": "vertical_pull",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.95,
+  "muscles": {
+   "lats": 1.0,
+   "upper_back": 0.5,
+   "delt_rear": 0.5,
+   "biceps": 0.5,
+   "brachialis": 0.5,
+   "forearms": 0.25
+  },
+  "variationNote": "A step toward full pull-ups. Enter the help weight as a negative number.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5548150"
+  ]
+ },
+ {
+  "id": "straight_arm_pulldown",
+  "name": "Straight-Arm Cable Pulldown",
+  "aliases": [
+   "lat prayer",
+   "straight arm pushdown"
+  ],
+  "group": "back",
+  "equipment": "cable",
+  "family": "pullover",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "lats": 1.0,
+   "delt_rear": 0.25,
+   "forearms": 0.25
+  },
+  "variationNote": "Trains the lats without the arms giving out first.",
+  "evidence": "moderate",
+  "sources": [
+   "https://mdpi.com/2076-3417/12/21/11138"
+  ]
+ },
+ {
+  "id": "machine_pullover",
+  "name": "Machine Pullover",
+  "aliases": [
+   "nautilus pullover"
+  ],
+  "group": "back",
+  "equipment": "machine",
+  "family": "pullover",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "lats": 1.0,
+   "delt_rear": 0.25,
+   "chest_mid_lower": 0.25
+  },
+  "variationNote": "Loads the lats through a long range with almost no grip or biceps work.",
+  "evidence": "inferred",
+  "sources": [
+   "https://mdpi.com/2076-3417/12/21/11138"
+  ]
+ },
+ {
+  "id": "d_handle_cable_row",
+  "name": "D-Handle Seated Cable Row",
+  "aliases": [
+   "d bar row",
+   "d-bar row",
+   "v-bar row"
+  ],
+  "group": "back",
+  "equipment": "cable",
+  "family": "row",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "lats": 1.0,
+   "upper_back": 1.0,
+   "delt_rear": 0.5,
+   "biceps": 0.5,
+   "brachialis": 0.5,
+   "forearms": 0.25,
+   "lower_back": 0.25
+  },
+  "variationNote": "Neutral grip and steady cable tension, with little lower back strain.",
+  "evidence": "moderate",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC449729",
+   "https://minds.wisc.edu/server/api/core/bitstreams/fbcbc957-be96-4dd5-8358-1cfb6e570f13/content",
+   "https://www.mdpi.com/2072-6643/8/6/331"
+  ]
+ },
+ {
+  "id": "close_grip_cable_row",
+  "name": "Close-Grip Seated Cable Row",
+  "aliases": [
+   "close grip row",
+   "narrow grip row"
+  ],
+  "group": "back",
+  "equipment": "cable",
+  "family": "row",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "lats": 1.0,
+   "upper_back": 1.0,
+   "delt_rear": 0.5,
+   "biceps": 0.5,
+   "brachialis": 0.5,
+   "forearms": 0.25,
+   "lower_back": 0.25
+  },
+  "variationNote": "Elbows stay by your sides and the pull is long, working lats and mid back together.",
+  "evidence": "moderate",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC449729",
+   "https://minds.wisc.edu/server/api/core/bitstreams/fbcbc957-be96-4dd5-8358-1cfb6e570f13/content",
+   "https://www.mdpi.com/2072-6643/8/6/331"
+  ]
+ },
+ {
+  "id": "wide_grip_cable_row",
+  "name": "Wide-Grip Seated Cable Row",
+  "aliases": [
+   "wide row"
+  ],
+  "group": "back",
+  "equipment": "cable",
+  "family": "row",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "upper_back": 1.0,
+   "lats": 0.75,
+   "delt_rear": 0.75,
+   "biceps": 0.5,
+   "brachialis": 0.5,
+   "forearms": 0.25,
+   "upper_traps": 0.25,
+   "lower_back": 0.25
+  },
+  "variationNote": "Elbows flare out, which shifts work toward the mid back and rear shoulders.",
+  "evidence": "inferred",
+  "sources": [
+   "https://minds.wisc.edu/server/api/core/bitstreams/fbcbc957-be96-4dd5-8358-1cfb6e570f13/content"
+  ]
+ },
+ {
+  "id": "single_arm_cable_row",
+  "name": "Single-Arm Cable Row",
+  "aliases": [
+   "one arm cable row"
+  ],
+  "group": "back",
+  "equipment": "cable",
+  "family": "row",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "lats": 1.0,
+   "upper_back": 0.75,
+   "delt_rear": 0.5,
+   "biceps": 0.5,
+   "brachialis": 0.5,
+   "forearms": 0.25,
+   "obliques": 0.25
+  },
+  "variationNote": "Works one side at a time with very little lower back load.",
+  "evidence": "inferred",
+  "sources": [
+   "https://www.backfitpro.com/medical-scientific-articles/2009/%5B80%5DFenwick,C.M.J.(2009)Comparison-of-different-rowing-exercises%5BJ.Strength-and-Cond.%5D.pdf"
+  ]
+ },
+ {
+  "id": "t_bar_row",
+  "name": "T-Bar Row",
+  "aliases": [
+   "t bar row",
+   "landmine row",
+   "d bar row"
+  ],
+  "group": "back",
+  "equipment": "barbell",
+  "family": "row",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "lats": 1.0,
+   "upper_back": 1.0,
+   "delt_rear": 0.5,
+   "biceps": 0.5,
+   "brachialis": 0.5,
+   "forearms": 0.5,
+   "lower_back": 0.5
+  },
+  "variationNote": "Allows heavy loads, but your lower back has to hold you in place.",
+  "evidence": "inferred",
+  "sources": [
+   "https://minds.wisc.edu/server/api/core/bitstreams/fbcbc957-be96-4dd5-8358-1cfb6e570f13/content",
+   "https://www.backfitpro.com/medical-scientific-articles/2009/%5B80%5DFenwick,C.M.J.(2009)Comparison-of-different-rowing-exercises%5BJ.Strength-and-Cond.%5D.pdf"
+  ]
+ },
+ {
+  "id": "chest_supported_t_bar_row",
+  "name": "Chest-Supported T-Bar Row Machine",
+  "aliases": [
+   "chest supported row machine"
+  ],
+  "group": "back",
+  "equipment": "machine",
+  "family": "row",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "lats": 1.0,
+   "upper_back": 1.0,
+   "delt_rear": 0.5,
+   "biceps": 0.5,
+   "brachialis": 0.5,
+   "forearms": 0.25,
+   "upper_traps": 0.25
+  },
+  "variationNote": "The pad takes your lower back out, so your upper back is what gives out first.",
+  "evidence": "inferred",
+  "sources": [
+   "https://minds.wisc.edu/server/api/core/bitstreams/fbcbc957-be96-4dd5-8358-1cfb6e570f13/content"
+  ]
+ },
+ {
+  "id": "barbell_row",
+  "name": "Barbell Bent-Over Row",
+  "aliases": [
+   "bent over row",
+   "bb row"
+  ],
+  "group": "back",
+  "equipment": "barbell",
+  "family": "row",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "lats": 1.0,
+   "upper_back": 1.0,
+   "delt_rear": 0.5,
+   "biceps": 0.5,
+   "brachialis": 0.5,
+   "forearms": 0.5,
+   "lower_back": 0.5,
+   "upper_traps": 0.25
+  },
+  "variationNote": "Heaviest free-weight row, and it also trains the lower back.",
+  "evidence": "moderate",
+  "sources": [
+   "https://minds.wisc.edu/server/api/core/bitstreams/fbcbc957-be96-4dd5-8358-1cfb6e570f13/content",
+   "https://www.backfitpro.com/medical-scientific-articles/2009/%5B80%5DFenwick,C.M.J.(2009)Comparison-of-different-rowing-exercises%5BJ.Strength-and-Cond.%5D.pdf"
+  ]
+ },
+ {
+  "id": "pendlay_row",
+  "name": "Pendlay Row",
+  "aliases": [
+   "dead stop row"
+  ],
+  "group": "back",
+  "equipment": "barbell",
+  "family": "row",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "lats": 1.0,
+   "upper_back": 1.0,
+   "delt_rear": 0.5,
+   "biceps": 0.5,
+   "brachialis": 0.5,
+   "forearms": 0.5,
+   "lower_back": 0.5,
+   "upper_traps": 0.25
+  },
+  "variationNote": "Every rep starts from the floor, which keeps your form honest.",
+  "evidence": "inferred",
+  "sources": [
+   "https://minds.wisc.edu/server/api/core/bitstreams/fbcbc957-be96-4dd5-8358-1cfb6e570f13/content",
+   "https://www.backfitpro.com/medical-scientific-articles/2009/%5B80%5DFenwick,C.M.J.(2009)Comparison-of-different-rowing-exercises%5BJ.Strength-and-Cond.%5D.pdf"
+  ]
+ },
+ {
+  "id": "dumbbell_row",
+  "name": "One-Arm Dumbbell Row",
+  "aliases": [
+   "single arm dumbbell row",
+   "db row"
+  ],
+  "group": "back",
+  "equipment": "dumbbell",
+  "family": "row",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "lats": 1.0,
+   "upper_back": 0.75,
+   "delt_rear": 0.5,
+   "biceps": 0.5,
+   "brachialis": 0.5,
+   "forearms": 0.5,
+   "lower_back": 0.25
+  },
+  "variationNote": "Trains each side alone with a hand to brace on. It grew the arm about half as much as curls in one study.",
+  "evidence": "moderate",
+  "sources": [
+   "https://paulogentil.com/pdf/Single-Joint%20Exercise%20Results%20in%20Higher%20Hypertrophy%20of%20Elbow%20Flexors%20Than%20Multijoint%20Exercise.pdf",
+   "https://ro.ecu.edu.au/ecuworks2022-2026/6832"
+  ]
+ },
+ {
+  "id": "chest_supported_dumbbell_row",
+  "name": "Chest-Supported Dumbbell Row",
+  "aliases": [
+   "incline dumbbell row",
+   "seal row"
+  ],
+  "group": "back",
+  "equipment": "dumbbell",
+  "family": "row",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "upper_back": 1.0,
+   "lats": 0.75,
+   "delt_rear": 0.5,
+   "biceps": 0.5,
+   "brachialis": 0.5,
+   "forearms": 0.25,
+   "upper_traps": 0.25
+  },
+  "variationNote": "Dumbbell range of motion with no lower back strain.",
+  "evidence": "inferred",
+  "sources": []
+ },
+ {
+  "id": "machine_row",
+  "name": "Seated Row Machine",
+  "aliases": [
+   "hammer strength row",
+   "plate loaded row"
+  ],
+  "group": "back",
+  "equipment": "machine",
+  "family": "row",
+  "loadType": "per_side",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "lats": 1.0,
+   "upper_back": 1.0,
+   "delt_rear": 0.5,
+   "biceps": 0.5,
+   "brachialis": 0.5,
+   "forearms": 0.25,
+   "upper_traps": 0.25
+  },
+  "variationNote": "Stable and easy to take close to failure. Enter the weight on each side.",
+  "evidence": "inferred",
+  "sources": [
+   "https://minds.wisc.edu/server/api/core/bitstreams/fbcbc957-be96-4dd5-8358-1cfb6e570f13/content"
+  ]
+ },
+ {
+  "id": "smith_row",
+  "name": "Smith Machine Row",
+  "aliases": [
+   "smith bent over row"
+  ],
+  "group": "back",
+  "equipment": "smith",
+  "family": "row",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "lats": 1.0,
+   "upper_back": 1.0,
+   "delt_rear": 0.5,
+   "biceps": 0.5,
+   "brachialis": 0.5,
+   "forearms": 0.5,
+   "lower_back": 0.5,
+   "upper_traps": 0.25
+  },
+  "variationNote": "A guided bar removes balance, though your lower back still holds the position.",
+  "evidence": "inferred",
+  "sources": [
+   "https://minds.wisc.edu/server/api/core/bitstreams/fbcbc957-be96-4dd5-8358-1cfb6e570f13/content"
+  ]
+ },
+ {
+  "id": "inverted_row",
+  "name": "Inverted Row",
+  "aliases": [
+   "bodyweight row",
+   "australian pull-up"
+  ],
+  "group": "back",
+  "equipment": "bodyweight",
+  "family": "row",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.6,
+  "muscles": {
+   "upper_back": 1.0,
+   "lats": 0.75,
+   "delt_rear": 0.5,
+   "biceps": 0.5,
+   "brachialis": 0.5,
+   "forearms": 0.25,
+   "lower_back": 0.25
+  },
+  "variationNote": "Bodyweight row with low lower back load; it hits the mid back hard.",
+  "evidence": "moderate",
+  "sources": [
+   "https://minds.wisc.edu/server/api/core/bitstreams/fbcbc957-be96-4dd5-8358-1cfb6e570f13/content",
+   "https://www.backfitpro.com/medical-scientific-articles/2009/%5B80%5DFenwick,C.M.J.(2009)Comparison-of-different-rowing-exercises%5BJ.Strength-and-Cond.%5D.pdf"
+  ]
+ },
+ {
+  "id": "barbell_shrug",
+  "name": "Barbell Shrug",
+  "aliases": [
+   "shrugs"
+  ],
+  "group": "back",
+  "equipment": "barbell",
+  "family": "shrug",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "upper_traps": 1.0,
+   "upper_back": 0.5,
+   "forearms": 0.5
+  },
+  "variationNote": "Easiest way to load the upper traps heavily.",
+  "evidence": "inferred",
+  "sources": []
+ },
+ {
+  "id": "dumbbell_shrug",
+  "name": "Dumbbell Shrug",
+  "aliases": [
+   "shrugs"
+  ],
+  "group": "back",
+  "equipment": "dumbbell",
+  "family": "shrug",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "upper_traps": 1.0,
+   "upper_back": 0.5,
+   "forearms": 0.5
+  },
+  "variationNote": "Arms hang at your sides, which gives a more natural path than a bar.",
+  "evidence": "inferred",
+  "sources": []
+ },
+ {
+  "id": "machine_shrug",
+  "name": "Machine Shrug",
+  "aliases": [
+   "shrugs"
+  ],
+  "group": "back",
+  "equipment": "machine",
+  "family": "shrug",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "upper_traps": 1.0,
+   "upper_back": 0.5,
+   "forearms": 0.25
+  },
+  "variationNote": "Stable, and easier on your grip than free weights.",
+  "evidence": "inferred",
+  "sources": []
+ },
+ {
+  "id": "smith_shrug",
+  "name": "Smith Machine Shrug",
+  "aliases": [
+   "shrugs"
+  ],
+  "group": "back",
+  "equipment": "smith",
+  "family": "shrug",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "upper_traps": 1.0,
+   "upper_back": 0.5,
+   "forearms": 0.5
+  },
+  "variationNote": "Heavy shrugs with no balancing.",
+  "evidence": "inferred",
+  "sources": []
+ },
+ {
+  "id": "barbell_deadlift",
+  "name": "Barbell Deadlift",
+  "aliases": [
+   "deadlift",
+   "conventional deadlift"
+  ],
+  "group": "back",
+  "equipment": "barbell",
+  "family": "deadlift",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "glute_max": 1.0,
+   "lower_back": 1.0,
+   "hamstrings": 0.5,
+   "quads": 0.5,
+   "adductors": 0.5,
+   "upper_traps": 0.5,
+   "upper_back": 0.5,
+   "forearms": 0.5,
+   "lats": 0.25
+  },
+  "variationNote": "Trains the whole back side of the body at once with the heaviest loads.",
+  "evidence": "moderate",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7046193",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6323186",
+   "https://read.qxmd.com/read/11932579/an-electromyographic-analysis-of-sumo-and-conventional-style-deadlifts",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12148905"
+  ]
+ },
+ {
+  "id": "sumo_deadlift",
+  "name": "Sumo Deadlift",
+  "aliases": [
+   "wide stance deadlift"
+  ],
+  "group": "back",
+  "equipment": "barbell",
+  "family": "deadlift",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "glute_max": 1.0,
+   "lower_back": 1.0,
+   "hamstrings": 0.5,
+   "quads": 0.5,
+   "adductors": 0.5,
+   "upper_traps": 0.5,
+   "upper_back": 0.5,
+   "forearms": 0.5,
+   "lats": 0.25
+  },
+  "variationNote": "Wide stance and more upright back, with a bit more quad work than conventional.",
+  "evidence": "moderate",
+  "sources": [
+   "https://read.qxmd.com/read/11932579/an-electromyographic-analysis-of-sumo-and-conventional-style-deadlifts",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12148905"
+  ]
+ },
+ {
+  "id": "trap_bar_deadlift",
+  "name": "Trap Bar Deadlift",
+  "aliases": [
+   "hex bar deadlift"
+  ],
+  "group": "back",
+  "equipment": "barbell",
+  "family": "deadlift",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "glute_max": 1.0,
+   "lower_back": 0.75,
+   "quads": 0.75,
+   "hamstrings": 0.5,
+   "adductors": 0.5,
+   "upper_traps": 0.5,
+   "upper_back": 0.5,
+   "forearms": 0.5,
+   "lats": 0.25
+  },
+  "variationNote": "More quads and a little less lower back and hamstrings than a straight bar.",
+  "evidence": "moderate",
+  "sources": [
+   "https://hhd.fullerton.edu/knes/_resources/pdfs/research-lab/bmep/Camara-%20An%20examination%20of.pdf"
+  ]
+ },
+ {
+  "id": "dumbbell_deadlift",
+  "name": "Dumbbell Deadlift",
+  "aliases": [
+   "db deadlift"
+  ],
+  "group": "back",
+  "equipment": "dumbbell",
+  "family": "deadlift",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "glute_max": 1.0,
+   "lower_back": 0.5,
+   "hamstrings": 0.5,
+   "quads": 0.5,
+   "adductors": 0.5,
+   "forearms": 0.5,
+   "upper_traps": 0.25,
+   "upper_back": 0.25
+  },
+  "variationNote": "Good for learning the movement, but your grip runs out before your legs do.",
+  "evidence": "inferred",
+  "sources": []
+ },
+ {
+  "id": "smith_deadlift",
+  "name": "Smith Machine Deadlift",
+  "aliases": [
+   "smith deadlift"
+  ],
+  "group": "back",
+  "equipment": "smith",
+  "family": "deadlift",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "glute_max": 1.0,
+   "lower_back": 0.75,
+   "hamstrings": 0.5,
+   "quads": 0.5,
+   "adductors": 0.5,
+   "upper_traps": 0.5,
+   "upper_back": 0.5,
+   "forearms": 0.5,
+   "lats": 0.25
+  },
+  "variationNote": "A fixed bar path, which removes balance but may not suit your build.",
+  "evidence": "inferred",
+  "sources": []
+ },
+ {
+  "id": "machine_deadlift",
+  "name": "Plate-Loaded Deadlift Machine",
+  "aliases": [
+   "deadlift machine"
+  ],
+  "group": "back",
+  "equipment": "machine",
+  "family": "deadlift",
+  "loadType": "per_side",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "glute_max": 1.0,
+   "lower_back": 0.75,
+   "hamstrings": 0.5,
+   "quads": 0.5,
+   "adductors": 0.5,
+   "forearms": 0.5,
+   "upper_traps": 0.25,
+   "upper_back": 0.25
+  },
+  "variationNote": "Side handles and a guided path make it easier to set up than a barbell. Enter the weight on each side.",
+  "evidence": "inferred",
+  "sources": []
+ },
+ {
+  "id": "rack_pull",
+  "name": "Rack Pull",
+  "aliases": [
+   "block pull",
+   "partial deadlift"
+  ],
+  "group": "back",
+  "equipment": "barbell",
+  "family": "deadlift",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "lower_back": 1.0,
+   "glute_max": 0.5,
+   "hamstrings": 0.5,
+   "upper_traps": 0.5,
+   "upper_back": 0.5,
+   "forearms": 0.5,
+   "quads": 0.25,
+   "adductors": 0.25,
+   "lats": 0.25
+  },
+  "variationNote": "Shorter lift from knee height that focuses on the back over the legs.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7046193"
+  ]
+ },
+ {
+  "id": "romanian_deadlift",
+  "name": "Romanian Deadlift",
+  "aliases": [
+   "rdl",
+   "barbell rdl"
+  ],
+  "group": "back",
+  "equipment": "barbell",
+  "family": "hinge",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "hamstrings": 1.0,
+   "glute_max": 1.0,
+   "lower_back": 0.75,
+   "adductors": 0.5,
+   "forearms": 0.5,
+   "upper_traps": 0.25,
+   "upper_back": 0.25
+  },
+  "variationNote": "Stretches the hamstrings under load and drops most of the quad work.",
+  "evidence": "moderate",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6323186",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8835508",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8057707"
+  ]
+ },
+ {
+  "id": "stiff_leg_deadlift",
+  "name": "Stiff-Leg Deadlift",
+  "aliases": [
+   "straight leg deadlift",
+   "sldl"
+  ],
+  "group": "back",
+  "equipment": "barbell",
+  "family": "hinge",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "hamstrings": 1.0,
+   "glute_max": 1.0,
+   "lower_back": 0.75,
+   "adductors": 0.5,
+   "forearms": 0.5,
+   "upper_traps": 0.25,
+   "upper_back": 0.25
+  },
+  "variationNote": "Straighter knees than a Romanian deadlift. It grew the hamstrings about 7% in 9 weeks in beginners.",
+  "evidence": "moderate",
+  "sources": [
+   "https://www.medrxiv.org/content/10.1101/2024.12.17.24319207.full.pdf",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8835508"
+  ]
+ },
+ {
+  "id": "dumbbell_romanian_deadlift",
+  "name": "Dumbbell Romanian Deadlift",
+  "aliases": [
+   "db rdl"
+  ],
+  "group": "back",
+  "equipment": "dumbbell",
+  "family": "hinge",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "hamstrings": 1.0,
+   "glute_max": 1.0,
+   "lower_back": 0.5,
+   "adductors": 0.5,
+   "forearms": 0.5,
+   "upper_traps": 0.25,
+   "upper_back": 0.25
+  },
+  "variationNote": "Same movement as the barbell version, with lighter loads and less lower back strain.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6323186",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8835508"
+  ]
+ },
+ {
+  "id": "smith_romanian_deadlift",
+  "name": "Smith Machine Romanian Deadlift",
+  "aliases": [
+   "smith rdl"
+  ],
+  "group": "back",
+  "equipment": "smith",
+  "family": "hinge",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "hamstrings": 1.0,
+   "glute_max": 1.0,
+   "lower_back": 0.5,
+   "adductors": 0.5,
+   "forearms": 0.5,
+   "upper_traps": 0.25,
+   "upper_back": 0.25
+  },
+  "variationNote": "A guided bar lets you focus on the hamstring stretch.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6323186",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8835508"
+  ]
+ },
+ {
+  "id": "good_morning",
+  "name": "Barbell Good Morning",
+  "aliases": [
+   "good mornings"
+  ],
+  "group": "back",
+  "equipment": "barbell",
+  "family": "hinge",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "lower_back": 1.0,
+   "hamstrings": 0.75,
+   "glute_max": 0.5,
+   "adductors": 0.25
+  },
+  "variationNote": "The bar sits on your back, so the lower back works hard at light weights.",
+  "evidence": "moderate",
+  "sources": [
+   "https://peerj.com/articles/708"
+  ]
+ },
+ {
+  "id": "back_extension_45",
+  "name": "45-Degree Back Extension",
+  "aliases": [
+   "hyperextension",
+   "roman chair"
+  ],
+  "group": "back",
+  "equipment": "bodyweight",
+  "family": "back_extension",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 0.5,
+  "muscles": {
+   "lower_back": 1.0,
+   "hamstrings": 1.0,
+   "glute_max": 1.0,
+   "adductors": 0.25
+  },
+  "variationNote": "Trains lower back, glutes and hamstrings together. Enter only added weight.",
+  "evidence": "moderate",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8057707"
+  ]
+ },
+ {
+  "id": "machine_back_extension",
+  "name": "Seated Back Extension Machine",
+  "aliases": [
+   "lower back machine"
+  ],
+  "group": "back",
+  "equipment": "machine",
+  "family": "back_extension",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "lower_back": 1.0,
+   "glute_max": 0.25,
+   "hamstrings": 0.25
+  },
+  "variationNote": "Keeps the work on the lower back, with far less glute and hamstring than the 45-degree version.",
+  "evidence": "moderate",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8057707"
+  ]
+ },
+ {
+  "id": "barbell_curl",
+  "name": "Barbell Curl",
+  "aliases": [
+   "bicep curl",
+   "straight bar curl"
+  ],
+  "group": "arms",
+  "equipment": "barbell",
+  "family": "curl",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "biceps": 1.0,
+   "brachialis": 1.0,
+   "forearms": 0.5
+  },
+  "variationNote": "Easiest curl to load heavier over time.",
+  "evidence": "moderate",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4592763",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047503/"
+  ]
+ },
+ {
+  "id": "ez_bar_curl",
+  "name": "EZ-Bar Curl",
+  "aliases": [
+   "ez curl"
+  ],
+  "group": "arms",
+  "equipment": "barbell",
+  "family": "curl",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "biceps": 1.0,
+   "brachialis": 1.0,
+   "forearms": 0.5
+  },
+  "variationNote": "The angled grip is easier on the wrists and works the biceps as well as a straight bar.",
+  "evidence": "moderate",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047503/"
+  ]
+ },
+ {
+  "id": "dumbbell_curl",
+  "name": "Dumbbell Curl",
+  "aliases": [
+   "db curl",
+   "alternating curl"
+  ],
+  "group": "arms",
+  "equipment": "dumbbell",
+  "family": "curl",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "biceps": 1.0,
+   "brachialis": 1.0,
+   "forearms": 0.5
+  },
+  "variationNote": "Each arm works alone, so a stronger side cannot take over.",
+  "evidence": "strong",
+  "sources": [
+   "https://paulogentil.com/pdf/Single-Joint%20Exercise%20Results%20in%20Higher%20Hypertrophy%20of%20Elbow%20Flexors%20Than%20Multijoint%20Exercise.pdf",
+   "https://ro.ecu.edu.au/ecuworks2022-2026/6832",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047503/"
+  ]
+ },
+ {
+  "id": "incline_dumbbell_curl",
+  "name": "Incline Dumbbell Curl",
+  "aliases": [
+   "incline curl"
+  ],
+  "group": "arms",
+  "equipment": "dumbbell",
+  "family": "curl",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "biceps": 1.0,
+   "brachialis": 1.0,
+   "forearms": 0.25
+  },
+  "variationNote": "Arms hang behind you, which slightly favored the upper part of the biceps in one study.",
+  "evidence": "moderate",
+  "sources": [
+   "https://ro.ecu.edu.au/ecuworks2022-2026/5817",
+   "https://www.acefitness.org/prosourcearticle/4933/ace-study-reveals-best-biceps-exercises"
+  ]
+ },
+ {
+  "id": "concentration_curl",
+  "name": "Concentration Curl",
+  "aliases": [],
+  "group": "arms",
+  "equipment": "dumbbell",
+  "family": "curl",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "biceps": 1.0,
+   "brachialis": 1.0,
+   "forearms": 0.25
+  },
+  "variationNote": "Strict one-arm curl with the highest biceps activity in one comparison.",
+  "evidence": "moderate",
+  "sources": [
+   "https://www.acefitness.org/prosourcearticle/4933/ace-study-reveals-best-biceps-exercises"
+  ]
+ },
+ {
+  "id": "spider_curl",
+  "name": "Spider Curl",
+  "aliases": [
+   "prone incline curl"
+  ],
+  "group": "arms",
+  "equipment": "dumbbell",
+  "family": "curl",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "biceps": 1.0,
+   "brachialis": 1.0,
+   "forearms": 0.25
+  },
+  "variationNote": "Arms hang in front of you, which makes swinging the weight difficult.",
+  "evidence": "inferred",
+  "sources": []
+ },
+ {
+  "id": "cable_curl",
+  "name": "Standing Cable Curl",
+  "aliases": [
+   "rope curl",
+   "cable bicep curl"
+  ],
+  "group": "arms",
+  "equipment": "cable",
+  "family": "curl",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "biceps": 1.0,
+   "brachialis": 1.0,
+   "forearms": 0.5
+  },
+  "variationNote": "Keeps tension on the biceps at the top, where free weights get easy.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7460162",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/"
+  ]
+ },
+ {
+  "id": "bayesian_cable_curl",
+  "name": "Behind-Body Cable Curl",
+  "aliases": [
+   "bayesian curl"
+  ],
+  "group": "arms",
+  "equipment": "cable",
+  "family": "curl",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "biceps": 1.0,
+   "brachialis": 1.0,
+   "forearms": 0.25
+  },
+  "variationNote": "Trains the biceps from a stretched position; it grew the arm as well as preacher curls.",
+  "evidence": "strong",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11906226/"
+  ]
+ },
+ {
+  "id": "machine_curl",
+  "name": "Machine Biceps Curl",
+  "aliases": [
+   "bicep curl machine"
+  ],
+  "group": "arms",
+  "equipment": "machine",
+  "family": "curl",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "biceps": 1.0,
+   "brachialis": 1.0,
+   "forearms": 0.25
+  },
+  "variationNote": "Stable and simple to push close to failure.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7460162"
+  ]
+ },
+ {
+  "id": "barbell_preacher_curl",
+  "name": "Barbell or EZ-Bar Preacher Curl",
+  "aliases": [
+   "preacher curl"
+  ],
+  "group": "arms",
+  "equipment": "barbell",
+  "family": "preacher_curl",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "biceps": 1.0,
+   "brachialis": 1.0,
+   "forearms": 0.25
+  },
+  "variationNote": "Hardest at the bottom, which slightly favored the lower part of the biceps in one study.",
+  "evidence": "strong",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7460162",
+   "https://ro.ecu.edu.au/ecuworks2022-2026/5817"
+  ]
+ },
+ {
+  "id": "dumbbell_preacher_curl",
+  "name": "Dumbbell Preacher Curl",
+  "aliases": [
+   "one arm preacher curl"
+  ],
+  "group": "arms",
+  "equipment": "dumbbell",
+  "family": "preacher_curl",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "biceps": 1.0,
+   "brachialis": 1.0,
+   "forearms": 0.25
+  },
+  "variationNote": "Preacher curl for one arm at a time.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7460162",
+   "https://ro.ecu.edu.au/ecuworks2022-2026/5817"
+  ]
+ },
+ {
+  "id": "cable_preacher_curl",
+  "name": "Cable Preacher Curl",
+  "aliases": [],
+  "group": "arms",
+  "equipment": "cable",
+  "family": "preacher_curl",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "biceps": 1.0,
+   "brachialis": 1.0,
+   "forearms": 0.25
+  },
+  "variationNote": "Grew the biceps the same as the barbell version, with steadier tension.",
+  "evidence": "strong",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7460162",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11906226/"
+  ]
+ },
+ {
+  "id": "machine_preacher_curl",
+  "name": "Machine Preacher Curl",
+  "aliases": [
+   "preacher machine"
+  ],
+  "group": "arms",
+  "equipment": "machine",
+  "family": "preacher_curl",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "biceps": 1.0,
+   "brachialis": 1.0,
+   "forearms": 0.25
+  },
+  "variationNote": "Arms stay locked on the pad, so it is hard to cheat.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7460162",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11906226/"
+  ]
+ },
+ {
+  "id": "hammer_curl",
+  "name": "Dumbbell Hammer Curl",
+  "aliases": [
+   "neutral grip curl"
+  ],
+  "group": "arms",
+  "equipment": "dumbbell",
+  "family": "hammer_curl",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "brachialis": 1.0,
+   "biceps": 0.75,
+   "forearms": 0.75
+  },
+  "variationNote": "Neutral grip shifts some work from the biceps to the brachialis and forearm.",
+  "evidence": "moderate",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4526813"
+  ]
+ },
+ {
+  "id": "rope_hammer_curl",
+  "name": "Cable Rope Hammer Curl",
+  "aliases": [
+   "rope curl neutral"
+  ],
+  "group": "arms",
+  "equipment": "cable",
+  "family": "hammer_curl",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "brachialis": 1.0,
+   "biceps": 0.75,
+   "forearms": 0.75
+  },
+  "variationNote": "Hammer curl with steady cable tension.",
+  "evidence": "moderate",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/"
+  ]
+ },
+ {
+  "id": "barbell_reverse_curl",
+  "name": "Barbell or EZ-Bar Reverse Curl",
+  "aliases": [
+   "overhand curl"
+  ],
+  "group": "arms",
+  "equipment": "barbell",
+  "family": "reverse_curl",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "brachialis": 1.0,
+   "forearms": 1.0,
+   "biceps": 0.5
+  },
+  "variationNote": "Overhand grip moves the work to the forearm and brachialis.",
+  "evidence": "moderate",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4526813",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/"
+  ]
+ },
+ {
+  "id": "cable_reverse_curl",
+  "name": "Cable Reverse Curl",
+  "aliases": [],
+  "group": "arms",
+  "equipment": "cable",
+  "family": "reverse_curl",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "brachialis": 1.0,
+   "forearms": 1.0,
+   "biceps": 0.5
+  },
+  "variationNote": "Reverse curl with steady tension and an easy setup.",
+  "evidence": "moderate",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4526813"
+  ]
+ },
+ {
+  "id": "dumbbell_reverse_curl",
+  "name": "Dumbbell Reverse Curl",
+  "aliases": [],
+  "group": "arms",
+  "equipment": "dumbbell",
+  "family": "reverse_curl",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "brachialis": 1.0,
+   "forearms": 1.0,
+   "biceps": 0.5
+  },
+  "variationNote": "Lets each wrist find a comfortable angle.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4526813",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/"
+  ]
+ },
+ {
+  "id": "barbell_wrist_curl",
+  "name": "Barbell Wrist Curl",
+  "aliases": [
+   "wrist curl"
+  ],
+  "group": "arms",
+  "equipment": "barbell",
+  "family": "wrist_curl",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "forearms": 1.0
+  },
+  "variationNote": "Main exercise for the inner forearm, and the simplest to load.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5972467"
+  ]
+ },
+ {
+  "id": "dumbbell_wrist_curl",
+  "name": "Dumbbell Wrist Curl",
+  "aliases": [
+   "wrist curl"
+  ],
+  "group": "arms",
+  "equipment": "dumbbell",
+  "family": "wrist_curl",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "forearms": 1.0
+  },
+  "variationNote": "Trains each forearm on its own.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5972467"
+  ]
+ },
+ {
+  "id": "cable_wrist_curl",
+  "name": "Cable Wrist Curl",
+  "aliases": [
+   "wrist curl"
+  ],
+  "group": "arms",
+  "equipment": "cable",
+  "family": "wrist_curl",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "forearms": 1.0
+  },
+  "variationNote": "Keeps tension on the forearm through the whole curl.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5972467"
+  ]
+ },
+ {
+  "id": "barbell_reverse_wrist_curl",
+  "name": "Barbell Reverse Wrist Curl",
+  "aliases": [
+   "wrist extension"
+  ],
+  "group": "arms",
+  "equipment": "barbell",
+  "family": "reverse_wrist_curl",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "forearms": 1.0
+  },
+  "variationNote": "Trains the outer forearm, which gripping exercises mostly miss.",
+  "evidence": "inferred",
+  "sources": []
+ },
+ {
+  "id": "dumbbell_reverse_wrist_curl",
+  "name": "Dumbbell Reverse Wrist Curl",
+  "aliases": [
+   "wrist extension"
+  ],
+  "group": "arms",
+  "equipment": "dumbbell",
+  "family": "reverse_wrist_curl",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "forearms": 1.0
+  },
+  "variationNote": "Outer forearm work, one arm at a time.",
+  "evidence": "inferred",
+  "sources": []
+ },
+ {
+  "id": "wrist_roller",
+  "name": "Wrist Roller",
+  "aliases": [],
+  "group": "arms",
+  "equipment": "barbell",
+  "family": "grip",
+  "loadType": "external",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "forearms": 1.0
+  },
+  "variationNote": "Works the forearm in both directions. Count one full roll up and down as a rep.",
+  "evidence": "inferred",
+  "sources": []
+ },
+ {
+  "id": "farmer_carry",
+  "name": "Dumbbell Farmer Carry",
+  "aliases": [
+   "farmers walk"
+  ],
+  "group": "arms",
+  "equipment": "dumbbell",
+  "family": "grip",
+  "loadType": "per_hand",
+  "bodyweightFraction": 0.0,
+  "muscles": {
+   "forearms": 0.75,
+   "upper_traps": 0.5,
+   "lower_back": 0.25,
+   "obliques": 0.25
+  },
+  "variationNote": "Builds grip while you walk. Enter the time in seconds.",
+  "evidence": "inferred",
+  "sources": [
+   "https://digitalcommons.wku.edu/ijesab/vol15/iss7/23"
+  ]
+ },
+ {
+  "id": "dead_hang",
+  "name": "Dead Hang",
+  "aliases": [
+   "bar hang"
+  ],
+  "group": "arms",
+  "equipment": "bodyweight",
+  "family": "grip",
+  "loadType": "bodyweight_plus",
+  "bodyweightFraction": 1.0,
+  "muscles": {
+   "forearms": 0.75
+  },
+  "variationNote": "Grip work with no equipment but a bar. Enter the time in seconds.",
+  "evidence": "inferred",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10249616"
+  ]
+ }
+]

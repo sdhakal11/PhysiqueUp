@@ -1,0 +1,7129 @@
+{
+ "modelVersion": 2,
+ "tolerance": 0.0001,
+ "note": "Exercise rows are frozen copies, so later edits to the exercise files don't break these. Set = [kg, reps], or [kg, seconds] for timed exercises. Dates are local.",
+ "exercises": {
+  "assisted_pull_up": {
+   "id": "assisted_pull_up",
+   "equipment": "machine",
+   "loadType": "bodyweight_plus",
+   "bodyweightFraction": 0.95,
+   "muscles": {
+    "lats": 1.0,
+    "upper_back": 0.5,
+    "delt_rear": 0.5,
+    "biceps": 0.5,
+    "brachialis": 0.5,
+    "forearms": 0.25
+   }
+  },
+  "barbell_back_squat": {
+   "id": "barbell_back_squat",
+   "equipment": "barbell",
+   "loadType": "external",
+   "bodyweightFraction": 0.88,
+   "muscles": {
+    "quads": 1.0,
+    "glute_max": 1.0,
+    "adductors": 0.7,
+    "lower_back": 0.3,
+    "glute_med": 0.2
+   }
+  },
+  "barbell_bench_press": {
+   "id": "barbell_bench_press",
+   "equipment": "barbell",
+   "loadType": "external",
+   "bodyweightFraction": 0.0,
+   "muscles": {
+    "chest_mid_lower": 1.0,
+    "delt_front": 0.7,
+    "chest_upper": 0.65,
+    "triceps_lateral_medial": 0.65,
+    "triceps_long": 0.2
+   }
+  },
+  "barbell_curl": {
+   "id": "barbell_curl",
+   "equipment": "barbell",
+   "loadType": "external",
+   "bodyweightFraction": 0.0,
+   "muscles": {
+    "biceps": 1.0,
+    "brachialis": 1.0,
+    "forearms": 0.5
+   }
+  },
+  "barbell_deadlift": {
+   "id": "barbell_deadlift",
+   "equipment": "barbell",
+   "loadType": "external",
+   "bodyweightFraction": 0.0,
+   "muscles": {
+    "glute_max": 1.0,
+    "lower_back": 1.0,
+    "hamstrings": 0.5,
+    "quads": 0.5,
+    "adductors": 0.5,
+    "upper_traps": 0.5,
+    "upper_back": 0.5,
+    "forearms": 0.5,
+    "lats": 0.25
+   }
+  },
+  "barbell_skull_crusher": {
+   "id": "barbell_skull_crusher",
+   "equipment": "barbell",
+   "loadType": "external",
+   "bodyweightFraction": 0.0,
+   "muscles": {
+    "triceps_long": 1.0,
+    "triceps_lateral_medial": 0.6,
+    "forearms": 0.1
+   }
+  },
+  "crunch": {
+   "id": "crunch",
+   "equipment": "bodyweight",
+   "loadType": "bodyweight_plus",
+   "bodyweightFraction": 0.3,
+   "muscles": {
+    "abs": 1.0,
+    "obliques": 0.4
+   }
+  },
+  "dead_hang": {
+   "id": "dead_hang",
+   "equipment": "bodyweight",
+   "loadType": "bodyweight_plus",
+   "bodyweightFraction": 1.0,
+   "muscles": {
+    "forearms": 0.75
+   }
+  },
+  "dumbbell_lunge": {
+   "id": "dumbbell_lunge",
+   "equipment": "dumbbell",
+   "loadType": "per_hand",
+   "bodyweightFraction": 0.75,
+   "muscles": {
+    "quads": 1.0,
+    "glute_max": 0.9,
+    "adductors": 0.6,
+    "glute_med": 0.4,
+    "forearms": 0.2
+   }
+  },
+  "farmer_carry": {
+   "id": "farmer_carry",
+   "equipment": "dumbbell",
+   "loadType": "per_hand",
+   "bodyweightFraction": 0.0,
+   "muscles": {
+    "forearms": 0.75,
+    "upper_traps": 0.5,
+    "lower_back": 0.25,
+    "obliques": 0.25
+   }
+  },
+  "hack_squat": {
+   "id": "hack_squat",
+   "equipment": "machine",
+   "loadType": "external",
+   "bodyweightFraction": 0.6,
+   "muscles": {
+    "quads": 1.0,
+    "glute_max": 0.8,
+    "adductors": 0.5,
+    "glute_med": 0.15
+   }
+  },
+  "lat_pulldown": {
+   "id": "lat_pulldown",
+   "equipment": "cable",
+   "loadType": "external",
+   "bodyweightFraction": 0.0,
+   "muscles": {
+    "lats": 1.0,
+    "upper_back": 0.5,
+    "biceps": 0.5,
+    "brachialis": 0.5,
+    "delt_rear": 0.25,
+    "forearms": 0.25
+   }
+  },
+  "leg_extension": {
+   "id": "leg_extension",
+   "equipment": "machine",
+   "loadType": "external",
+   "bodyweightFraction": 0.0,
+   "muscles": {
+    "quads": 1.0
+   }
+  },
+  "leg_press": {
+   "id": "leg_press",
+   "equipment": "machine",
+   "loadType": "external",
+   "bodyweightFraction": 0.0,
+   "muscles": {
+    "quads": 1.0,
+    "glute_max": 1.0,
+    "adductors": 0.5,
+    "hamstrings": 0.15,
+    "glute_med": 0.2
+   }
+  },
+  "parallel_bar_dip": {
+   "id": "parallel_bar_dip",
+   "equipment": "bodyweight",
+   "loadType": "bodyweight_plus",
+   "bodyweightFraction": 0.95,
+   "muscles": {
+    "triceps_lateral_medial": 0.8,
+    "chest_mid_lower": 0.7,
+    "delt_front": 0.5,
+    "triceps_long": 0.4,
+    "chest_upper": 0.3,
+    "forearms": 0.1
+   }
+  },
+  "plank": {
+   "id": "plank",
+   "equipment": "bodyweight",
+   "loadType": "bodyweight_plus",
+   "bodyweightFraction": 0.6,
+   "muscles": {
+    "abs": 0.4,
+    "obliques": 0.5
+   }
+  },
+  "seated_leg_curl": {
+   "id": "seated_leg_curl",
+   "equipment": "machine",
+   "loadType": "external",
+   "bodyweightFraction": 0.0,
+   "muscles": {
+    "hamstrings": 1.0
+   }
+  },
+  "single_arm_cable_pushdown": {
+   "id": "single_arm_cable_pushdown",
+   "equipment": "cable",
+   "loadType": "per_hand",
+   "bodyweightFraction": 0.0,
+   "muscles": {
+    "triceps_lateral_medial": 0.75,
+    "triceps_long": 0.75,
+    "forearms": 0.1
+   }
+  }
+ },
+ "functions": {
+  "pctOfMax": [
+   {
+    "reps": 1,
+    "out": 1.0
+   },
+   {
+    "reps": 2,
+    "out": 0.9375
+   },
+   {
+    "reps": 5,
+    "out": 0.857143
+   },
+   {
+    "reps": 8,
+    "out": 0.789474
+   },
+   {
+    "reps": 12,
+    "out": 0.714286
+   },
+   {
+    "reps": 20,
+    "out": 0.6
+   },
+   {
+    "reps": 21,
+    "out": 0.58
+   },
+   {
+    "reps": 30,
+    "out": 0.4
+   },
+   {
+    "reps": 34,
+    "out": 0.32
+   },
+   {
+    "reps": 35,
+    "out": 0.3
+   },
+   {
+    "reps": 60,
+    "out": 0.3
+   }
+  ],
+  "effort": [
+   {
+    "q": 1.1,
+    "out": 1.0
+   },
+   {
+    "q": 1,
+    "out": 1.0
+   },
+   {
+    "q": 0.95,
+    "out": 0.9
+   },
+   {
+    "q": 0.8,
+    "out": 0.6
+   },
+   {
+    "q": 0.6,
+    "out": 0.2
+   },
+   {
+    "q": 0.45,
+    "out": 0.1
+   },
+   {
+    "q": 0.3,
+    "out": 0.0
+   },
+   {
+    "q": 0.1,
+    "out": 0.0
+   }
+  ],
+  "timedEffort": [
+   {
+    "seconds": 60,
+    "share": 1,
+    "out": 1.0
+   },
+   {
+    "seconds": 10,
+    "share": 1,
+    "out": 0.5
+   },
+   {
+    "seconds": 45,
+    "share": 0.75,
+    "out": 0.75
+   },
+   {
+    "seconds": 15,
+    "share": 0.25,
+    "out": 0.0
+   }
+  ],
+  "heightFactor": [
+   {
+    "sex": "male",
+    "heightCm": 160,
+    "out": 1.196289
+   },
+   {
+    "sex": "male",
+    "heightCm": 175,
+    "out": 1.0
+   },
+   {
+    "sex": "male",
+    "heightCm": 185,
+    "out": 0.894814
+   },
+   {
+    "sex": "male",
+    "heightCm": 150,
+    "out": 1.25
+   },
+   {
+    "sex": "female",
+    "heightCm": 155,
+    "out": 1.092362
+   },
+   {
+    "sex": "unspecified",
+    "heightCm": 170,
+    "out": 0.982431
+   }
+  ],
+  "strengthFactor": [
+   {
+    "exercise": "barbell_back_squat",
+    "sex": "male",
+    "bodyweightKg": 70,
+    "referenceE1rm": 101.333333,
+    "out": 0.957212
+   },
+   {
+    "exercise": "barbell_back_squat",
+    "sex": "male",
+    "bodyweightKg": 95,
+    "referenceE1rm": 101.333333,
+    "out": 0.909481
+   },
+   {
+    "exercise": "leg_extension",
+    "sex": "male",
+    "bodyweightKg": 70,
+    "referenceE1rm": 77,
+    "out": 0.969951
+   },
+   {
+    "exercise": "parallel_bar_dip",
+    "sex": "male",
+    "bodyweightKg": 70,
+    "referenceE1rm": 90,
+    "out": 0.936422
+   },
+   {
+    "exercise": "hack_squat",
+    "sex": "male",
+    "bodyweightKg": 70,
+    "referenceE1rm": 120,
+    "out": 1.0
+   },
+   {
+    "exercise": "barbell_deadlift",
+    "sex": "female",
+    "bodyweightKg": 60,
+    "referenceE1rm": 40,
+    "out": 0.82631
+   }
+  ],
+  "strengthScore": [
+   {
+    "exercise": "barbell_back_squat",
+    "sex": "male",
+    "bodyweightKg": 80,
+    "oneRepMax": 132,
+    "out": 50.0
+   },
+   {
+    "exercise": "barbell_back_squat",
+    "sex": "male",
+    "bodyweightKg": 70,
+    "oneRepMax": 50,
+    "out": 3.635606
+   },
+   {
+    "exercise": "barbell_deadlift",
+    "sex": "male",
+    "bodyweightKg": 80,
+    "oneRepMax": 300,
+    "out": 95.0
+   },
+   {
+    "exercise": "barbell_bench_press",
+    "sex": "male",
+    "bodyweightKg": 70,
+    "oneRepMax": 80,
+    "out": 35.88864
+   }
+  ],
+  "sessionCap": [
+   {
+    "sets": 5,
+    "out": 5
+   },
+   {
+    "sets": 11,
+    "out": 11
+   },
+   {
+    "sets": 15,
+    "out": 12.0
+   }
+  ],
+  "grow": [
+   {
+    "condition": 0,
+    "peak": 0,
+    "sets": 7.2,
+    "weekSets": 7.2,
+    "heightFactor": 1,
+    "out": [
+     1.909188,
+     1.909188
+    ]
+   },
+   {
+    "condition": 40,
+    "peak": 40,
+    "sets": 5,
+    "weekSets": 10,
+    "heightFactor": 1.06,
+    "out": [
+     40.4293,
+     40.4293
+    ]
+   },
+   {
+    "condition": 10,
+    "peak": 30,
+    "sets": 8,
+    "weekSets": 8,
+    "heightFactor": 1,
+    "out": [
+     12.44514,
+     30
+    ]
+   },
+   {
+    "condition": 29.5,
+    "peak": 30,
+    "sets": 8,
+    "weekSets": 8,
+    "heightFactor": 1,
+    "out": [
+     30.66691,
+     30.66691
+    ]
+   },
+   {
+    "condition": 99.99,
+    "peak": 99.99,
+    "sets": 11,
+    "weekSets": 11,
+    "heightFactor": 1.25,
+    "out": [
+     99.99,
+     99.99
+    ]
+   }
+  ],
+  "fade": [
+   {
+    "condition": 40,
+    "peak": 40,
+    "coverSets": 0,
+    "out": 39.333281
+   },
+   {
+    "condition": 40,
+    "peak": 40,
+    "coverSets": 1,
+    "out": 39.66499
+   },
+   {
+    "condition": 40,
+    "peak": 40,
+    "coverSets": 2,
+    "out": 40.0
+   },
+   {
+    "condition": 6,
+    "peak": 40,
+    "coverSets": 0,
+    "out": 6
+   },
+   {
+    "condition": 20,
+    "peak": 60,
+    "coverSets": 0,
+    "out": 19.784297
+   }
+  ],
+  "seedFromExperience": [
+   {
+    "months": 0,
+    "sessionsPerWeek": 1,
+    "heightFactor": 1.0,
+    "out": 0.0
+   },
+   {
+    "months": 6,
+    "sessionsPerWeek": 1,
+    "heightFactor": 1.0,
+    "out": 25.365019
+   },
+   {
+    "months": 12,
+    "sessionsPerWeek": 2,
+    "heightFactor": 1.0,
+    "out": 49.01219
+   },
+   {
+    "months": 120,
+    "sessionsPerWeek": 3,
+    "heightFactor": 1.0,
+    "out": 85.0
+   }
+  ],
+  "level": [
+   {
+    "exp": 0,
+    "muscles": 1,
+    "out": [
+     1,
+     0,
+     100
+    ]
+   },
+   {
+    "exp": 99,
+    "muscles": 1,
+    "out": [
+     1,
+     99,
+     100
+    ]
+   },
+   {
+    "exp": 100,
+    "muscles": 1,
+    "out": [
+     2,
+     0,
+     200
+    ]
+   },
+   {
+    "exp": 300,
+    "muscles": 1,
+    "out": [
+     3,
+     0,
+     300
+    ]
+   },
+   {
+    "exp": 4209,
+    "muscles": 1,
+    "out": [
+     9,
+     609,
+     900
+    ]
+   },
+   {
+    "exp": 1400,
+    "muscles": 7,
+    "out": [
+     2,
+     700,
+     1400
+    ]
+   },
+   {
+    "exp": 699,
+    "muscles": 7,
+    "out": [
+     1,
+     699,
+     700
+    ]
+   }
+  ],
+  "color": [
+   {
+    "score": 0,
+    "out": "#4B4F68"
+   },
+   {
+    "score": 0.5,
+    "out": "#4B506A"
+   },
+   {
+    "score": 1.9,
+    "out": "#4B5270"
+   },
+   {
+    "score": 2.5,
+    "out": "#4B5372"
+   },
+   {
+    "score": 20,
+    "out": "#4670B8"
+   },
+   {
+    "score": 33.3,
+    "out": "#3593C5"
+   },
+   {
+    "score": 50,
+    "out": "#2DB9B5"
+   },
+   {
+    "score": 66.6,
+    "out": "#93CD85"
+   },
+   {
+    "score": 80,
+    "out": "#FFC93C"
+   },
+   {
+    "score": 99.9,
+    "out": "#FFF0B3"
+   },
+   {
+    "score": 100,
+    "out": "#FFF0B3"
+   }
+  ]
+ },
+ "scenarios": [
+  {
+   "name": "example leg day, first ever",
+   "profile": {
+    "sex": "male",
+    "heightCm": 170,
+    "bodyweights": [
+     [
+      "2026-01-05",
+      70
+     ]
+    ],
+    "startDate": "2026-01-05",
+    "seed": null
+   },
+   "workouts": [
+    {
+     "date": "2026-01-05",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         80.0,
+         8
+        ],
+        [
+         80.0,
+         8
+        ],
+        [
+         80.0,
+         8
+        ],
+        [
+         80.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         9
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "today": "2026-01-05",
+   "expected": {
+    "condition": {
+     "quads": 2.060637,
+     "hamstrings": 1.459987,
+     "glute_max": 1.455808,
+     "glute_med": 0.644226,
+     "adductors": 1.218016,
+     "calves_gastroc": 0.0,
+     "calves_soleus": 0.0,
+     "lats": 0.0,
+     "upper_back": 0.0,
+     "upper_traps": 0.0,
+     "lower_back": 0.791488,
+     "chest_upper": 0.0,
+     "chest_mid_lower": 0.0,
+     "delt_front": 0.0,
+     "delt_side": 0.0,
+     "delt_rear": 0.0,
+     "biceps": 0.0,
+     "brachialis": 0.0,
+     "triceps_long": 0.0,
+     "triceps_lateral_medial": 0.0,
+     "forearms": 0.0,
+     "abs": 0.0,
+     "obliques": 0.0
+    },
+    "peak": {
+     "quads": 2.060637,
+     "hamstrings": 1.459987,
+     "glute_max": 1.455808,
+     "glute_med": 0.651057,
+     "adductors": 1.218016,
+     "calves_gastroc": 0.0,
+     "calves_soleus": 0.0,
+     "lats": 0.0,
+     "upper_back": 0.0,
+     "upper_traps": 0.0,
+     "lower_back": 0.797379,
+     "chest_upper": 0.0,
+     "chest_mid_lower": 0.0,
+     "delt_front": 0.0,
+     "delt_side": 0.0,
+     "delt_rear": 0.0,
+     "biceps": 0.0,
+     "brachialis": 0.0,
+     "triceps_long": 0.0,
+     "triceps_lateral_medial": 0.0,
+     "forearms": 0.0,
+     "abs": 0.0,
+     "obliques": 0.0
+    },
+    "exp": {
+     "quads": 75,
+     "hamstrings": 37,
+     "glute_max": 37,
+     "glute_med": 7,
+     "adductors": 26,
+     "calves_gastroc": 0,
+     "calves_soleus": 0,
+     "lats": 0,
+     "upper_back": 0,
+     "upper_traps": 0,
+     "lower_back": 11,
+     "chest_upper": 0,
+     "chest_mid_lower": 0,
+     "delt_front": 0,
+     "delt_side": 0,
+     "delt_rear": 0,
+     "biceps": 0,
+     "brachialis": 0,
+     "triceps_long": 0,
+     "triceps_lateral_medial": 0,
+     "forearms": 0,
+     "abs": 0,
+     "obliques": 0
+    },
+    "groupExp": {
+     "legs": 182,
+     "arms": 0,
+     "chest": 0,
+     "back": 11,
+     "shoulders": 0,
+     "core": 0
+    },
+    "groupCondition": {
+     "legs": 1.375463,
+     "arms": 0.0,
+     "chest": 0.0,
+     "back": 0.197872,
+     "shoulders": 0.0,
+     "core": 0.0
+    },
+    "lastDay": {
+     "date": "2026-01-05",
+     "sets": {
+      "quads": 7.46933,
+      "hamstrings": 3.749527,
+      "glute_max": 3.72809,
+      "glute_med": 0.745618,
+      "adductors": 2.609663,
+      "lower_back": 1.118427
+     },
+     "exp": {
+      "quads": 75,
+      "hamstrings": 37,
+      "glute_max": 37,
+      "glute_med": 7,
+      "adductors": 26,
+      "lower_back": 11
+     },
+     "detail": [
+      {
+       "exercise": "barbell_back_squat",
+       "key": "barbell_back_squat",
+       "referenceE1rm": 101.333333,
+       "todayE1rm": 101.333333,
+       "effort": [
+        1.0,
+        1.0,
+        1.0,
+        0.894737
+       ],
+       "strengthFactor": 0.957212,
+       "pr": false
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "key": "seated_leg_curl",
+       "referenceE1rm": 63.0,
+       "todayE1rm": 63.0,
+       "effort": [
+        1.0,
+        1.0,
+        1.0,
+        0.857143
+       ],
+       "strengthFactor": 0.9721,
+       "pr": false
+      },
+      {
+       "exercise": "leg_extension",
+       "key": "leg_extension",
+       "referenceE1rm": 77.0,
+       "todayE1rm": 77.0,
+       "effort": [
+        1.0,
+        1.0,
+        1.0,
+        0.857143
+       ],
+       "strengthFactor": 0.969951,
+       "pr": false
+      }
+     ],
+     "conditionChange": {
+      "quads": 2.060637,
+      "hamstrings": 1.459987,
+      "glute_max": 1.455808,
+      "glute_med": 0.644226,
+      "adductors": 1.218016,
+      "lower_back": 0.791488
+     }
+    }
+   }
+  },
+  {
+   "name": "26 weekly leg days",
+   "profile": {
+    "sex": "male",
+    "heightCm": 170,
+    "bodyweights": [
+     [
+      "2026-01-05",
+      70
+     ]
+    ],
+    "startDate": "2026-01-05",
+    "seed": null
+   },
+   "workouts": [
+    {
+     "date": "2026-01-05",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         80.0,
+         8
+        ],
+        [
+         80.0,
+         8
+        ],
+        [
+         80.0,
+         8
+        ],
+        [
+         80.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-01-12",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         81.0,
+         8
+        ],
+        [
+         81.0,
+         8
+        ],
+        [
+         81.0,
+         8
+        ],
+        [
+         81.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-01-19",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         81.5,
+         8
+        ],
+        [
+         81.5,
+         8
+        ],
+        [
+         81.5,
+         8
+        ],
+        [
+         81.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-01-26",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         82.5,
+         8
+        ],
+        [
+         82.5,
+         8
+        ],
+        [
+         82.5,
+         8
+        ],
+        [
+         82.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-02-02",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         83.0,
+         8
+        ],
+        [
+         83.0,
+         8
+        ],
+        [
+         83.0,
+         8
+        ],
+        [
+         83.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-02-09",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         84.0,
+         8
+        ],
+        [
+         84.0,
+         8
+        ],
+        [
+         84.0,
+         8
+        ],
+        [
+         84.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-02-16",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         85.0,
+         8
+        ],
+        [
+         85.0,
+         8
+        ],
+        [
+         85.0,
+         8
+        ],
+        [
+         85.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-02-23",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         85.5,
+         8
+        ],
+        [
+         85.5,
+         8
+        ],
+        [
+         85.5,
+         8
+        ],
+        [
+         85.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-03-02",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         86.5,
+         8
+        ],
+        [
+         86.5,
+         8
+        ],
+        [
+         86.5,
+         8
+        ],
+        [
+         86.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-03-09",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         87.0,
+         8
+        ],
+        [
+         87.0,
+         8
+        ],
+        [
+         87.0,
+         8
+        ],
+        [
+         87.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         60,
+         12
+        ],
+        [
+         60,
+         12
+        ],
+        [
+         60,
+         12
+        ],
+        [
+         60,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-03-16",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         88.0,
+         8
+        ],
+        [
+         88.0,
+         8
+        ],
+        [
+         88.0,
+         8
+        ],
+        [
+         88.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         50,
+         12
+        ],
+        [
+         50,
+         12
+        ],
+        [
+         50,
+         12
+        ],
+        [
+         50,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         61,
+         12
+        ],
+        [
+         61,
+         12
+        ],
+        [
+         61,
+         12
+        ],
+        [
+         61,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-03-23",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         89.0,
+         8
+        ],
+        [
+         89.0,
+         8
+        ],
+        [
+         89.0,
+         8
+        ],
+        [
+         89.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         50,
+         12
+        ],
+        [
+         50,
+         12
+        ],
+        [
+         50,
+         12
+        ],
+        [
+         50,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         61,
+         12
+        ],
+        [
+         61,
+         12
+        ],
+        [
+         61,
+         12
+        ],
+        [
+         61,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-03-30",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         89.5,
+         8
+        ],
+        [
+         89.5,
+         8
+        ],
+        [
+         89.5,
+         8
+        ],
+        [
+         89.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         50,
+         12
+        ],
+        [
+         50,
+         12
+        ],
+        [
+         50,
+         12
+        ],
+        [
+         50,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         62,
+         12
+        ],
+        [
+         62,
+         12
+        ],
+        [
+         62,
+         12
+        ],
+        [
+         62,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-04-06",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         90.5,
+         8
+        ],
+        [
+         90.5,
+         8
+        ],
+        [
+         90.5,
+         8
+        ],
+        [
+         90.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         51,
+         12
+        ],
+        [
+         51,
+         12
+        ],
+        [
+         51,
+         12
+        ],
+        [
+         51,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         62,
+         12
+        ],
+        [
+         62,
+         12
+        ],
+        [
+         62,
+         12
+        ],
+        [
+         62,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-04-13",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         91.0,
+         8
+        ],
+        [
+         91.0,
+         8
+        ],
+        [
+         91.0,
+         8
+        ],
+        [
+         91.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         51,
+         12
+        ],
+        [
+         51,
+         12
+        ],
+        [
+         51,
+         12
+        ],
+        [
+         51,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         63,
+         12
+        ],
+        [
+         63,
+         12
+        ],
+        [
+         63,
+         12
+        ],
+        [
+         63,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-04-20",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         92.0,
+         8
+        ],
+        [
+         92.0,
+         8
+        ],
+        [
+         92.0,
+         8
+        ],
+        [
+         92.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         52,
+         12
+        ],
+        [
+         52,
+         12
+        ],
+        [
+         52,
+         12
+        ],
+        [
+         52,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         63,
+         12
+        ],
+        [
+         63,
+         12
+        ],
+        [
+         63,
+         12
+        ],
+        [
+         63,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-04-27",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         93.0,
+         8
+        ],
+        [
+         93.0,
+         8
+        ],
+        [
+         93.0,
+         8
+        ],
+        [
+         93.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         52,
+         12
+        ],
+        [
+         52,
+         12
+        ],
+        [
+         52,
+         12
+        ],
+        [
+         52,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         64,
+         12
+        ],
+        [
+         64,
+         12
+        ],
+        [
+         64,
+         12
+        ],
+        [
+         64,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-05-04",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         93.5,
+         8
+        ],
+        [
+         93.5,
+         8
+        ],
+        [
+         93.5,
+         8
+        ],
+        [
+         93.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         53,
+         12
+        ],
+        [
+         53,
+         12
+        ],
+        [
+         53,
+         12
+        ],
+        [
+         53,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         64,
+         12
+        ],
+        [
+         64,
+         12
+        ],
+        [
+         64,
+         12
+        ],
+        [
+         64,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-05-11",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         94.5,
+         8
+        ],
+        [
+         94.5,
+         8
+        ],
+        [
+         94.5,
+         8
+        ],
+        [
+         94.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         53,
+         12
+        ],
+        [
+         53,
+         12
+        ],
+        [
+         53,
+         12
+        ],
+        [
+         53,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         65,
+         12
+        ],
+        [
+         65,
+         12
+        ],
+        [
+         65,
+         12
+        ],
+        [
+         65,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-05-18",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         95.0,
+         8
+        ],
+        [
+         95.0,
+         8
+        ],
+        [
+         95.0,
+         8
+        ],
+        [
+         95.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         54,
+         12
+        ],
+        [
+         54,
+         12
+        ],
+        [
+         54,
+         12
+        ],
+        [
+         54,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         65,
+         12
+        ],
+        [
+         65,
+         12
+        ],
+        [
+         65,
+         12
+        ],
+        [
+         65,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-05-25",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         96.0,
+         8
+        ],
+        [
+         96.0,
+         8
+        ],
+        [
+         96.0,
+         8
+        ],
+        [
+         96.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         54,
+         12
+        ],
+        [
+         54,
+         12
+        ],
+        [
+         54,
+         12
+        ],
+        [
+         54,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         66,
+         12
+        ],
+        [
+         66,
+         12
+        ],
+        [
+         66,
+         12
+        ],
+        [
+         66,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-06-01",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         97.0,
+         8
+        ],
+        [
+         97.0,
+         8
+        ],
+        [
+         97.0,
+         8
+        ],
+        [
+         97.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         54,
+         12
+        ],
+        [
+         54,
+         12
+        ],
+        [
+         54,
+         12
+        ],
+        [
+         54,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         67,
+         12
+        ],
+        [
+         67,
+         12
+        ],
+        [
+         67,
+         12
+        ],
+        [
+         67,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-06-08",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         97.5,
+         8
+        ],
+        [
+         97.5,
+         8
+        ],
+        [
+         97.5,
+         8
+        ],
+        [
+         97.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         67,
+         12
+        ],
+        [
+         67,
+         12
+        ],
+        [
+         67,
+         12
+        ],
+        [
+         67,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-06-15",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         98.5,
+         8
+        ],
+        [
+         98.5,
+         8
+        ],
+        [
+         98.5,
+         8
+        ],
+        [
+         98.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         68,
+         12
+        ],
+        [
+         68,
+         12
+        ],
+        [
+         68,
+         12
+        ],
+        [
+         68,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-06-22",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         99.0,
+         8
+        ],
+        [
+         99.0,
+         8
+        ],
+        [
+         99.0,
+         8
+        ],
+        [
+         99.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         68,
+         12
+        ],
+        [
+         68,
+         12
+        ],
+        [
+         68,
+         12
+        ],
+        [
+         68,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-06-29",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         100.0,
+         8
+        ],
+        [
+         100.0,
+         8
+        ],
+        [
+         100.0,
+         8
+        ],
+        [
+         100.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         69,
+         12
+        ],
+        [
+         69,
+         12
+        ],
+        [
+         69,
+         12
+        ],
+        [
+         69,
+         9
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "today": "2026-07-05",
+   "expected": {
+    "condition": {
+     "quads": 35.535797,
+     "hamstrings": 27.94111,
+     "glute_max": 28.001115,
+     "glute_med": 11.778124,
+     "adductors": 24.516657,
+     "calves_gastroc": 0.0,
+     "calves_soleus": 0.0,
+     "lats": 0.0,
+     "upper_back": 0.0,
+     "upper_traps": 0.0,
+     "lower_back": 17.466736,
+     "chest_upper": 0.0,
+     "chest_mid_lower": 0.0,
+     "delt_front": 0.0,
+     "delt_side": 0.0,
+     "delt_rear": 0.0,
+     "biceps": 0.0,
+     "brachialis": 0.0,
+     "triceps_long": 0.0,
+     "triceps_lateral_medial": 0.0,
+     "forearms": 0.0,
+     "abs": 0.0,
+     "obliques": 0.0
+    },
+    "peak": {
+     "quads": 35.535797,
+     "hamstrings": 27.94111,
+     "glute_max": 28.001115,
+     "glute_med": 12.076232,
+     "adductors": 24.516657,
+     "calves_gastroc": 0.0,
+     "calves_soleus": 0.0,
+     "lats": 0.0,
+     "upper_back": 0.0,
+     "upper_traps": 0.0,
+     "lower_back": 17.466736,
+     "chest_upper": 0.0,
+     "chest_mid_lower": 0.0,
+     "delt_front": 0.0,
+     "delt_side": 0.0,
+     "delt_rear": 0.0,
+     "biceps": 0.0,
+     "brachialis": 0.0,
+     "triceps_long": 0.0,
+     "triceps_lateral_medial": 0.0,
+     "forearms": 0.0,
+     "abs": 0.0,
+     "obliques": 0.0
+    },
+    "exp": {
+     "quads": 2084,
+     "hamstrings": 1019,
+     "glute_max": 1060,
+     "glute_med": 207,
+     "adductors": 741,
+     "calves_gastroc": 0,
+     "calves_soleus": 0,
+     "lats": 0,
+     "upper_back": 0,
+     "upper_traps": 0,
+     "lower_back": 315,
+     "chest_upper": 0,
+     "chest_mid_lower": 0,
+     "delt_front": 0,
+     "delt_side": 0,
+     "delt_rear": 0,
+     "biceps": 0,
+     "brachialis": 0,
+     "triceps_long": 0,
+     "triceps_lateral_medial": 0,
+     "forearms": 0,
+     "abs": 0,
+     "obliques": 0
+    },
+    "groupExp": {
+     "legs": 5111,
+     "arms": 0,
+     "chest": 0,
+     "back": 315,
+     "shoulders": 0,
+     "core": 0
+    },
+    "groupCondition": {
+     "legs": 25.208123,
+     "arms": 0.0,
+     "chest": 0.0,
+     "back": 4.366684,
+     "shoulders": 0.0,
+     "core": 0.0
+    },
+    "lastDay": {
+     "date": "2026-06-29",
+     "sets": {
+      "quads": 7.812666,
+      "hamstrings": 3.874564,
+      "glute_max": 3.941975,
+      "glute_med": 0.788395,
+      "adductors": 2.759383,
+      "lower_back": 1.182593
+     },
+     "exp": {
+      "quads": 83,
+      "hamstrings": 39,
+      "glute_max": 42,
+      "glute_med": 8,
+      "adductors": 29,
+      "lower_back": 13
+     },
+     "detail": [
+      {
+       "exercise": "barbell_back_squat",
+       "key": "barbell_back_squat",
+       "referenceE1rm": 126.666667,
+       "todayE1rm": 126.666667,
+       "effort": [
+        1.0,
+        1.0,
+        1.0,
+        0.894737
+       ],
+       "strengthFactor": 1.012129,
+       "pr": true
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "key": "seated_leg_curl",
+       "referenceE1rm": 78.4,
+       "todayE1rm": 78.4,
+       "effort": [
+        1.0,
+        1.0,
+        1.0,
+        0.857143
+       ],
+       "strengthFactor": 1.004517,
+       "pr": false
+      },
+      {
+       "exercise": "leg_extension",
+       "key": "leg_extension",
+       "referenceE1rm": 96.6,
+       "todayE1rm": 96.6,
+       "effort": [
+        1.0,
+        1.0,
+        1.0,
+        0.857143
+       ],
+       "strengthFactor": 1.003513,
+       "pr": true
+      }
+     ],
+     "conditionChange": {
+      "quads": 0.900422,
+      "hamstrings": 0.78757,
+      "glute_max": 0.793206,
+      "glute_med": 0.579084,
+      "adductors": 0.727444,
+      "lower_back": 0.566206
+     }
+    }
+   }
+  },
+  {
+   "name": "10 weeks on, one skipped week",
+   "profile": {
+    "sex": "male",
+    "heightCm": 170,
+    "bodyweights": [
+     [
+      "2026-01-05",
+      70
+     ]
+    ],
+    "startDate": "2026-01-05",
+    "seed": null
+   },
+   "workouts": [
+    {
+     "date": "2026-01-05",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         80.0,
+         8
+        ],
+        [
+         80.0,
+         8
+        ],
+        [
+         80.0,
+         8
+        ],
+        [
+         80.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-01-12",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         81.0,
+         8
+        ],
+        [
+         81.0,
+         8
+        ],
+        [
+         81.0,
+         8
+        ],
+        [
+         81.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-01-19",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         81.5,
+         8
+        ],
+        [
+         81.5,
+         8
+        ],
+        [
+         81.5,
+         8
+        ],
+        [
+         81.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-01-26",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         82.5,
+         8
+        ],
+        [
+         82.5,
+         8
+        ],
+        [
+         82.5,
+         8
+        ],
+        [
+         82.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-02-02",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         83.0,
+         8
+        ],
+        [
+         83.0,
+         8
+        ],
+        [
+         83.0,
+         8
+        ],
+        [
+         83.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-02-09",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         84.0,
+         8
+        ],
+        [
+         84.0,
+         8
+        ],
+        [
+         84.0,
+         8
+        ],
+        [
+         84.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-02-16",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         85.0,
+         8
+        ],
+        [
+         85.0,
+         8
+        ],
+        [
+         85.0,
+         8
+        ],
+        [
+         85.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-02-23",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         85.5,
+         8
+        ],
+        [
+         85.5,
+         8
+        ],
+        [
+         85.5,
+         8
+        ],
+        [
+         85.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-03-02",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         86.5,
+         8
+        ],
+        [
+         86.5,
+         8
+        ],
+        [
+         86.5,
+         8
+        ],
+        [
+         86.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-03-09",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         87.0,
+         8
+        ],
+        [
+         87.0,
+         8
+        ],
+        [
+         87.0,
+         8
+        ],
+        [
+         87.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         60,
+         12
+        ],
+        [
+         60,
+         12
+        ],
+        [
+         60,
+         12
+        ],
+        [
+         60,
+         9
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "today": "2026-03-22",
+   "expected": {
+    "condition": {
+     "quads": 17.421501,
+     "hamstrings": 12.930906,
+     "glute_max": 12.923659,
+     "glute_med": 5.139362,
+     "adductors": 11.024706,
+     "calves_gastroc": 0.0,
+     "calves_soleus": 0.0,
+     "lats": 0.0,
+     "upper_back": 0.0,
+     "upper_traps": 0.0,
+     "lower_back": 7.087126,
+     "chest_upper": 0.0,
+     "chest_mid_lower": 0.0,
+     "delt_front": 0.0,
+     "delt_side": 0.0,
+     "delt_rear": 0.0,
+     "biceps": 0.0,
+     "brachialis": 0.0,
+     "triceps_long": 0.0,
+     "triceps_lateral_medial": 0.0,
+     "forearms": 0.0,
+     "abs": 0.0,
+     "obliques": 0.0
+    },
+    "peak": {
+     "quads": 17.421501,
+     "hamstrings": 12.930906,
+     "glute_max": 12.923659,
+     "glute_med": 5.681144,
+     "adductors": 11.024706,
+     "calves_gastroc": 0.0,
+     "calves_soleus": 0.0,
+     "lats": 0.0,
+     "upper_back": 0.0,
+     "upper_traps": 0.0,
+     "lower_back": 7.452839,
+     "chest_upper": 0.0,
+     "chest_mid_lower": 0.0,
+     "delt_front": 0.0,
+     "delt_side": 0.0,
+     "delt_rear": 0.0,
+     "biceps": 0.0,
+     "brachialis": 0.0,
+     "triceps_long": 0.0,
+     "triceps_lateral_medial": 0.0,
+     "forearms": 0.0,
+     "abs": 0.0,
+     "obliques": 0.0
+    },
+    "exp": {
+     "quads": 788,
+     "hamstrings": 386,
+     "glute_max": 398,
+     "glute_med": 79,
+     "adductors": 278,
+     "calves_gastroc": 0,
+     "calves_soleus": 0,
+     "lats": 0,
+     "upper_back": 0,
+     "upper_traps": 0,
+     "lower_back": 119,
+     "chest_upper": 0,
+     "chest_mid_lower": 0,
+     "delt_front": 0,
+     "delt_side": 0,
+     "delt_rear": 0,
+     "biceps": 0,
+     "brachialis": 0,
+     "triceps_long": 0,
+     "triceps_lateral_medial": 0,
+     "forearms": 0,
+     "abs": 0,
+     "obliques": 0
+    },
+    "groupExp": {
+     "legs": 1929,
+     "arms": 0,
+     "chest": 0,
+     "back": 119,
+     "shoulders": 0,
+     "core": 0
+    },
+    "groupCondition": {
+     "legs": 11.911349,
+     "arms": 0.0,
+     "chest": 0.0,
+     "back": 1.771782,
+     "shoulders": 0.0,
+     "core": 0.0
+    },
+    "lastDay": {
+     "date": "2026-03-09",
+     "sets": {
+      "quads": 7.597484,
+      "hamstrings": 3.79773,
+      "glute_max": 3.807095,
+      "glute_med": 0.761419,
+      "adductors": 2.664966,
+      "lower_back": 1.142128
+     },
+     "exp": {
+      "quads": 81,
+      "hamstrings": 38,
+      "glute_max": 41,
+      "glute_med": 8,
+      "adductors": 28,
+      "lower_back": 12
+     },
+     "detail": [
+      {
+       "exercise": "barbell_back_squat",
+       "key": "barbell_back_squat",
+       "referenceE1rm": 110.2,
+       "todayE1rm": 110.2,
+       "effort": [
+        1.0,
+        1.0,
+        1.0,
+        0.894737
+       ],
+       "strengthFactor": 0.977497,
+       "pr": true
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "key": "seated_leg_curl",
+       "referenceE1rm": 68.6,
+       "todayE1rm": 68.6,
+       "effort": [
+        1.0,
+        1.0,
+        1.0,
+        0.857143
+       ],
+       "strengthFactor": 0.984597,
+       "pr": false
+      },
+      {
+       "exercise": "leg_extension",
+       "key": "leg_extension",
+       "referenceE1rm": 84.0,
+       "todayE1rm": 84.0,
+       "effort": [
+        1.0,
+        1.0,
+        1.0,
+        0.857143
+       ],
+       "strengthFactor": 0.982694,
+       "pr": true
+      }
+     ],
+     "conditionChange": {
+      "quads": 1.468031,
+      "hamstrings": 1.143359,
+      "glute_max": 1.144998,
+      "glute_med": 0.618683,
+      "adductors": 0.996364,
+      "lower_back": 0.700641
+     }
+    }
+   }
+  },
+  {
+   "name": "10 weeks on, 10 weeks off",
+   "profile": {
+    "sex": "male",
+    "heightCm": 170,
+    "bodyweights": [
+     [
+      "2026-01-05",
+      70
+     ]
+    ],
+    "startDate": "2026-01-05",
+    "seed": null
+   },
+   "workouts": [
+    {
+     "date": "2026-01-05",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         80.0,
+         8
+        ],
+        [
+         80.0,
+         8
+        ],
+        [
+         80.0,
+         8
+        ],
+        [
+         80.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-01-12",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         81.0,
+         8
+        ],
+        [
+         81.0,
+         8
+        ],
+        [
+         81.0,
+         8
+        ],
+        [
+         81.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-01-19",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         81.5,
+         8
+        ],
+        [
+         81.5,
+         8
+        ],
+        [
+         81.5,
+         8
+        ],
+        [
+         81.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-01-26",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         82.5,
+         8
+        ],
+        [
+         82.5,
+         8
+        ],
+        [
+         82.5,
+         8
+        ],
+        [
+         82.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-02-02",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         83.0,
+         8
+        ],
+        [
+         83.0,
+         8
+        ],
+        [
+         83.0,
+         8
+        ],
+        [
+         83.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-02-09",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         84.0,
+         8
+        ],
+        [
+         84.0,
+         8
+        ],
+        [
+         84.0,
+         8
+        ],
+        [
+         84.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-02-16",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         85.0,
+         8
+        ],
+        [
+         85.0,
+         8
+        ],
+        [
+         85.0,
+         8
+        ],
+        [
+         85.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-02-23",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         85.5,
+         8
+        ],
+        [
+         85.5,
+         8
+        ],
+        [
+         85.5,
+         8
+        ],
+        [
+         85.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-03-02",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         86.5,
+         8
+        ],
+        [
+         86.5,
+         8
+        ],
+        [
+         86.5,
+         8
+        ],
+        [
+         86.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-03-09",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         87.0,
+         8
+        ],
+        [
+         87.0,
+         8
+        ],
+        [
+         87.0,
+         8
+        ],
+        [
+         87.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         60,
+         12
+        ],
+        [
+         60,
+         12
+        ],
+        [
+         60,
+         12
+        ],
+        [
+         60,
+         9
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "today": "2026-05-24",
+   "expected": {
+    "condition": {
+     "quads": 6.865786,
+     "hamstrings": 5.096049,
+     "glute_max": 5.093193,
+     "glute_med": 2.083344,
+     "adductors": 4.344819,
+     "calves_gastroc": 0.0,
+     "calves_soleus": 0.0,
+     "lats": 0.0,
+     "upper_back": 0.0,
+     "upper_traps": 0.0,
+     "lower_back": 2.832128,
+     "chest_upper": 0.0,
+     "chest_mid_lower": 0.0,
+     "delt_front": 0.0,
+     "delt_side": 0.0,
+     "delt_rear": 0.0,
+     "biceps": 0.0,
+     "brachialis": 0.0,
+     "triceps_long": 0.0,
+     "triceps_lateral_medial": 0.0,
+     "forearms": 0.0,
+     "abs": 0.0,
+     "obliques": 0.0
+    },
+    "peak": {
+     "quads": 17.421501,
+     "hamstrings": 12.930906,
+     "glute_max": 12.923659,
+     "glute_med": 5.681144,
+     "adductors": 11.024706,
+     "calves_gastroc": 0.0,
+     "calves_soleus": 0.0,
+     "lats": 0.0,
+     "upper_back": 0.0,
+     "upper_traps": 0.0,
+     "lower_back": 7.452839,
+     "chest_upper": 0.0,
+     "chest_mid_lower": 0.0,
+     "delt_front": 0.0,
+     "delt_side": 0.0,
+     "delt_rear": 0.0,
+     "biceps": 0.0,
+     "brachialis": 0.0,
+     "triceps_long": 0.0,
+     "triceps_lateral_medial": 0.0,
+     "forearms": 0.0,
+     "abs": 0.0,
+     "obliques": 0.0
+    },
+    "exp": {
+     "quads": 788,
+     "hamstrings": 386,
+     "glute_max": 398,
+     "glute_med": 79,
+     "adductors": 278,
+     "calves_gastroc": 0,
+     "calves_soleus": 0,
+     "lats": 0,
+     "upper_back": 0,
+     "upper_traps": 0,
+     "lower_back": 119,
+     "chest_upper": 0,
+     "chest_mid_lower": 0,
+     "delt_front": 0,
+     "delt_side": 0,
+     "delt_rear": 0,
+     "biceps": 0,
+     "brachialis": 0,
+     "triceps_long": 0,
+     "triceps_lateral_medial": 0,
+     "forearms": 0,
+     "abs": 0,
+     "obliques": 0
+    },
+    "groupExp": {
+     "legs": 1929,
+     "arms": 0,
+     "chest": 0,
+     "back": 119,
+     "shoulders": 0,
+     "core": 0
+    },
+    "groupCondition": {
+     "legs": 4.698299,
+     "arms": 0.0,
+     "chest": 0.0,
+     "back": 0.708032,
+     "shoulders": 0.0,
+     "core": 0.0
+    },
+    "lastDay": {
+     "date": "2026-03-09",
+     "sets": {
+      "quads": 7.597484,
+      "hamstrings": 3.79773,
+      "glute_max": 3.807095,
+      "glute_med": 0.761419,
+      "adductors": 2.664966,
+      "lower_back": 1.142128
+     },
+     "exp": {
+      "quads": 81,
+      "hamstrings": 38,
+      "glute_max": 41,
+      "glute_med": 8,
+      "adductors": 28,
+      "lower_back": 12
+     },
+     "detail": [
+      {
+       "exercise": "barbell_back_squat",
+       "key": "barbell_back_squat",
+       "referenceE1rm": 110.2,
+       "todayE1rm": 110.2,
+       "effort": [
+        1.0,
+        1.0,
+        1.0,
+        0.894737
+       ],
+       "strengthFactor": 0.977497,
+       "pr": true
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "key": "seated_leg_curl",
+       "referenceE1rm": 68.6,
+       "todayE1rm": 68.6,
+       "effort": [
+        1.0,
+        1.0,
+        1.0,
+        0.857143
+       ],
+       "strengthFactor": 0.984597,
+       "pr": false
+      },
+      {
+       "exercise": "leg_extension",
+       "key": "leg_extension",
+       "referenceE1rm": 84.0,
+       "todayE1rm": 84.0,
+       "effort": [
+        1.0,
+        1.0,
+        1.0,
+        0.857143
+       ],
+       "strengthFactor": 0.982694,
+       "pr": true
+      }
+     ],
+     "conditionChange": {
+      "quads": 1.468031,
+      "hamstrings": 1.143359,
+      "glute_max": 1.144998,
+      "glute_med": 0.618683,
+      "adductors": 0.996364,
+      "lower_back": 0.700641
+     }
+    }
+   }
+  },
+  {
+   "name": "10 on, 10 off, 3 back",
+   "profile": {
+    "sex": "male",
+    "heightCm": 170,
+    "bodyweights": [
+     [
+      "2026-01-05",
+      70
+     ]
+    ],
+    "startDate": "2026-01-05",
+    "seed": null
+   },
+   "workouts": [
+    {
+     "date": "2026-01-05",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         80.0,
+         8
+        ],
+        [
+         80.0,
+         8
+        ],
+        [
+         80.0,
+         8
+        ],
+        [
+         80.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-01-12",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         81.0,
+         8
+        ],
+        [
+         81.0,
+         8
+        ],
+        [
+         81.0,
+         8
+        ],
+        [
+         81.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         12
+        ],
+        [
+         45,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-01-19",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         81.5,
+         8
+        ],
+        [
+         81.5,
+         8
+        ],
+        [
+         81.5,
+         8
+        ],
+        [
+         81.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         12
+        ],
+        [
+         56,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-01-26",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         82.5,
+         8
+        ],
+        [
+         82.5,
+         8
+        ],
+        [
+         82.5,
+         8
+        ],
+        [
+         82.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         12
+        ],
+        [
+         46,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-02-02",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         83.0,
+         8
+        ],
+        [
+         83.0,
+         8
+        ],
+        [
+         83.0,
+         8
+        ],
+        [
+         83.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         12
+        ],
+        [
+         57,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-02-09",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         84.0,
+         8
+        ],
+        [
+         84.0,
+         8
+        ],
+        [
+         84.0,
+         8
+        ],
+        [
+         84.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-02-16",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         85.0,
+         8
+        ],
+        [
+         85.0,
+         8
+        ],
+        [
+         85.0,
+         8
+        ],
+        [
+         85.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-02-23",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         85.5,
+         8
+        ],
+        [
+         85.5,
+         8
+        ],
+        [
+         85.5,
+         8
+        ],
+        [
+         85.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         12
+        ],
+        [
+         48,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-03-02",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         86.5,
+         8
+        ],
+        [
+         86.5,
+         8
+        ],
+        [
+         86.5,
+         8
+        ],
+        [
+         86.5,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         12
+        ],
+        [
+         59,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-03-09",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         87.0,
+         8
+        ],
+        [
+         87.0,
+         8
+        ],
+        [
+         87.0,
+         8
+        ],
+        [
+         87.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         12
+        ],
+        [
+         49,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         60,
+         12
+        ],
+        [
+         60,
+         12
+        ],
+        [
+         60,
+         12
+        ],
+        [
+         60,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-05-25",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         84.0,
+         8
+        ],
+        [
+         84.0,
+         8
+        ],
+        [
+         84.0,
+         8
+        ],
+        [
+         84.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-06-01",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         84.0,
+         8
+        ],
+        [
+         84.0,
+         8
+        ],
+        [
+         84.0,
+         8
+        ],
+        [
+         84.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-06-08",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         84.0,
+         8
+        ],
+        [
+         84.0,
+         8
+        ],
+        [
+         84.0,
+         8
+        ],
+        [
+         84.0,
+         6
+        ]
+       ]
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "sets": [
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         12
+        ],
+        [
+         47,
+         9
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         12
+        ],
+        [
+         58,
+         9
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "today": "2026-06-08",
+   "expected": {
+    "condition": {
+     "quads": 14.349004,
+     "hamstrings": 10.648805,
+     "glute_max": 10.675802,
+     "glute_med": 4.491618,
+     "adductors": 9.119408,
+     "calves_gastroc": 0.0,
+     "calves_soleus": 0.0,
+     "lats": 0.0,
+     "upper_back": 0.0,
+     "upper_traps": 0.0,
+     "lower_back": 5.925153,
+     "chest_upper": 0.0,
+     "chest_mid_lower": 0.0,
+     "delt_front": 0.0,
+     "delt_side": 0.0,
+     "delt_rear": 0.0,
+     "biceps": 0.0,
+     "brachialis": 0.0,
+     "triceps_long": 0.0,
+     "triceps_lateral_medial": 0.0,
+     "forearms": 0.0,
+     "abs": 0.0,
+     "obliques": 0.0
+    },
+    "peak": {
+     "quads": 17.421501,
+     "hamstrings": 12.930906,
+     "glute_max": 12.923659,
+     "glute_med": 5.681144,
+     "adductors": 11.024706,
+     "calves_gastroc": 0.0,
+     "calves_soleus": 0.0,
+     "lats": 0.0,
+     "upper_back": 0.0,
+     "upper_traps": 0.0,
+     "lower_back": 7.452839,
+     "chest_upper": 0.0,
+     "chest_mid_lower": 0.0,
+     "delt_front": 0.0,
+     "delt_side": 0.0,
+     "delt_rear": 0.0,
+     "biceps": 0.0,
+     "brachialis": 0.0,
+     "triceps_long": 0.0,
+     "triceps_lateral_medial": 0.0,
+     "forearms": 0.0,
+     "abs": 0.0,
+     "obliques": 0.0
+    },
+    "exp": {
+     "quads": 1005,
+     "hamstrings": 494,
+     "glute_max": 506,
+     "glute_med": 101,
+     "adductors": 354,
+     "calves_gastroc": 0,
+     "calves_soleus": 0,
+     "lats": 0,
+     "upper_back": 0,
+     "upper_traps": 0,
+     "lower_back": 152,
+     "chest_upper": 0,
+     "chest_mid_lower": 0,
+     "delt_front": 0,
+     "delt_side": 0,
+     "delt_rear": 0,
+     "biceps": 0,
+     "brachialis": 0,
+     "triceps_long": 0,
+     "triceps_lateral_medial": 0,
+     "forearms": 0,
+     "abs": 0,
+     "obliques": 0
+    },
+    "groupExp": {
+     "legs": 2460,
+     "arms": 0,
+     "chest": 0,
+     "back": 152,
+     "shoulders": 0,
+     "core": 0
+    },
+    "groupCondition": {
+     "legs": 9.839123,
+     "arms": 0.0,
+     "chest": 0.0,
+     "back": 1.481288,
+     "shoulders": 0.0,
+     "core": 0.0
+    },
+    "lastDay": {
+     "date": "2026-06-08",
+     "sets": {
+      "quads": 7.545005,
+      "hamstrings": 3.774064,
+      "glute_max": 3.773842,
+      "glute_med": 0.754768,
+      "adductors": 2.641689,
+      "lower_back": 1.132153
+     },
+     "exp": {
+      "quads": 75,
+      "hamstrings": 38,
+      "glute_max": 38,
+      "glute_med": 8,
+      "adductors": 26,
+      "lower_back": 11
+     },
+     "detail": [
+      {
+       "exercise": "barbell_back_squat",
+       "key": "barbell_back_squat",
+       "referenceE1rm": 106.4,
+       "todayE1rm": 106.4,
+       "effort": [
+        1.0,
+        1.0,
+        1.0,
+        0.894737
+       ],
+       "strengthFactor": 0.968959,
+       "pr": false
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "key": "seated_leg_curl",
+       "referenceE1rm": 65.8,
+       "todayE1rm": 65.8,
+       "effort": [
+        1.0,
+        1.0,
+        1.0,
+        0.857143
+       ],
+       "strengthFactor": 0.978461,
+       "pr": false
+      },
+      {
+       "exercise": "leg_extension",
+       "key": "leg_extension",
+       "referenceE1rm": 81.2,
+       "todayE1rm": 81.2,
+       "effort": [
+        1.0,
+        1.0,
+        1.0,
+        0.857143
+       ],
+       "strengthFactor": 0.977709,
+       "pr": false
+      }
+     ],
+     "conditionChange": {
+      "quads": 2.409014,
+      "hamstrings": 1.826562,
+      "glute_max": 1.82538,
+      "glute_med": 0.893723,
+      "adductors": 1.57117,
+      "lower_back": 1.089823
+     }
+    }
+   }
+  },
+  {
+   "name": "warm-ups, a record, cap, timed, assisted, unloaded and bodyweight change",
+   "profile": {
+    "sex": "male",
+    "heightCm": 170,
+    "bodyweights": [
+     [
+      "2026-01-05",
+      70
+     ],
+     [
+      "2026-01-12",
+      72.5
+     ]
+    ],
+    "startDate": "2026-01-05",
+    "seed": null
+   },
+   "workouts": [
+    {
+     "date": "2026-01-05",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         20,
+         10
+        ],
+        [
+         60,
+         5
+        ],
+        [
+         100,
+         5
+        ],
+        [
+         100,
+         5
+        ]
+       ]
+      },
+      {
+       "exercise": "plank",
+       "sets": [
+        [
+         0,
+         60
+        ],
+        [
+         0,
+         30
+        ]
+       ]
+      },
+      {
+       "exercise": "dead_hang",
+       "sets": [
+        [
+         0,
+         40
+        ]
+       ]
+      },
+      {
+       "exercise": "assisted_pull_up",
+       "sets": [
+        [
+         -20,
+         8
+        ],
+        [
+         -20,
+         7
+        ]
+       ]
+      },
+      {
+       "exercise": "dumbbell_lunge",
+       "sets": [
+        [
+         0,
+         15
+        ],
+        [
+         14,
+         10
+        ]
+       ]
+      },
+      {
+       "exercise": "parallel_bar_dip",
+       "sets": [
+        [
+         0,
+         8
+        ],
+        [
+         10,
+         5
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-01-12",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         105,
+         5
+        ],
+        [
+         105,
+         5
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         12
+        ],
+        [
+         55,
+         12
+        ]
+       ]
+      },
+      {
+       "exercise": "leg_press",
+       "sets": [
+        [
+         140,
+         10
+        ],
+        [
+         140,
+         10
+        ],
+        [
+         140,
+         10
+        ],
+        [
+         140,
+         10
+        ],
+        [
+         140,
+         10
+        ],
+        [
+         140,
+         10
+        ]
+       ]
+      },
+      {
+       "exercise": "farmer_carry",
+       "sets": [
+        [
+         30,
+         40
+        ]
+       ]
+      },
+      {
+       "exercise": "plank",
+       "sets": [
+        [
+         0,
+         70
+        ]
+       ]
+      },
+      {
+       "exercise": "dumbbell_lunge",
+       "sets": [
+        [
+         0,
+         18
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-01-12",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         105,
+         4
+        ]
+       ]
+      },
+      {
+       "exercise": "crunch",
+       "sets": [
+        [
+         0,
+         30
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-01-15",
+     "entries": [
+      {
+       "exercise": "leg_extension",
+       "sets": [
+        [
+         57.5,
+         12
+        ],
+        [
+         57.5,
+         10
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "today": "2026-01-17",
+   "expected": {
+    "condition": {
+     "quads": 4.460404,
+     "hamstrings": 0.668882,
+     "glute_max": 3.783495,
+     "glute_med": 1.904661,
+     "adductors": 2.983807,
+     "calves_gastroc": 0.0,
+     "calves_soleus": 0.0,
+     "lats": 1.046129,
+     "upper_back": 0.66573,
+     "upper_traps": 0.494506,
+     "lower_back": 1.35719,
+     "chest_upper": 0.468057,
+     "chest_mid_lower": 0.770998,
+     "delt_front": 0.627398,
+     "delt_side": 0.0,
+     "delt_rear": 0.66573,
+     "biceps": 0.66573,
+     "brachialis": 0.66573,
+     "triceps_long": 0.550697,
+     "triceps_lateral_medial": 0.840075,
+     "forearms": 1.728088,
+     "abs": 1.435973,
+     "obliques": 1.413873
+    },
+    "peak": {
+     "quads": 4.460404,
+     "hamstrings": 0.707578,
+     "glute_max": 3.783495,
+     "glute_med": 1.904661,
+     "adductors": 2.983807,
+     "calves_gastroc": 0.0,
+     "calves_soleus": 0.0,
+     "lats": 1.052167,
+     "upper_back": 0.743995,
+     "upper_traps": 0.533146,
+     "lower_back": 1.371968,
+     "chest_upper": 0.548474,
+     "chest_mid_lower": 0.837808,
+     "delt_front": 0.708077,
+     "delt_side": 0.0,
+     "delt_rear": 0.743995,
+     "biceps": 0.743995,
+     "brachialis": 0.743995,
+     "triceps_long": 0.633323,
+     "triceps_lateral_medial": 0.895654,
+     "forearms": 1.728088,
+     "abs": 1.435973,
+     "obliques": 1.421028
+    },
+    "exp": {
+     "quads": 192,
+     "hamstrings": 9,
+     "glute_max": 142,
+     "glute_med": 35,
+     "adductors": 86,
+     "calves_gastroc": 0,
+     "calves_soleus": 0,
+     "lats": 19,
+     "upper_back": 10,
+     "upper_traps": 5,
+     "lower_back": 19,
+     "chest_upper": 5,
+     "chest_mid_lower": 12,
+     "delt_front": 9,
+     "delt_side": 0,
+     "delt_rear": 10,
+     "biceps": 10,
+     "brachialis": 10,
+     "triceps_long": 7,
+     "triceps_lateral_medial": 14,
+     "forearms": 28,
+     "abs": 21,
+     "obliques": 21
+    },
+    "groupExp": {
+     "legs": 464,
+     "arms": 69,
+     "chest": 17,
+     "back": 53,
+     "shoulders": 19,
+     "core": 42
+    },
+    "groupCondition": {
+     "legs": 2.751286,
+     "arms": 0.898781,
+     "chest": 0.664969,
+     "back": 0.946051,
+     "shoulders": 0.419308,
+     "core": 1.427133
+    },
+    "lastDay": {
+     "date": "2026-01-15",
+     "sets": {
+      "quads": 1.853338
+     },
+     "exp": {
+      "quads": 21
+     },
+     "detail": [
+      {
+       "exercise": "leg_extension",
+       "key": "leg_extension",
+       "referenceE1rm": 80.5,
+       "todayE1rm": 80.5,
+       "effort": [
+        1.0,
+        0.904762
+       ],
+       "strengthFactor": 0.973003,
+       "pr": true
+      }
+     ],
+     "conditionChange": {
+      "quads": 0.339664
+     }
+    }
+   }
+  },
+  {
+   "name": "rules: all-time record after a long gap, 20-rep cap on bests, unloaded strength factor, positive assist, future and pre-start workouts",
+   "profile": {
+    "sex": "male",
+    "heightCm": 170,
+    "bodyweights": [
+     [
+      "2026-01-05",
+      70
+     ]
+    ],
+    "startDate": "2026-01-15",
+    "seed": null
+   },
+   "workouts": [
+    {
+     "date": "2026-01-05",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         100,
+         5
+        ]
+       ]
+      },
+      {
+       "exercise": "barbell_curl",
+       "sets": [
+        [
+         20,
+         30
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-04-15",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         90,
+         5
+        ]
+       ]
+      },
+      {
+       "exercise": "barbell_curl",
+       "sets": [
+        [
+         21,
+         20
+        ],
+        [
+         1,
+         5
+        ]
+       ]
+      },
+      {
+       "exercise": "assisted_pull_up",
+       "sets": [
+        [
+         20,
+         8
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-04-22",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         95,
+         5
+        ],
+        [
+         0,
+         20
+        ]
+       ]
+      },
+      {
+       "exercise": "assisted_pull_up",
+       "sets": [
+        [
+         15,
+         8
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-05-05",
+     "entries": [
+      {
+       "exercise": "barbell_back_squat",
+       "sets": [
+        [
+         200,
+         5
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "today": "2026-04-23",
+   "expected": {
+    "condition": {
+     "quads": 2.124386,
+     "hamstrings": 0.0,
+     "glute_max": 2.124386,
+     "glute_med": 0.91772,
+     "adductors": 1.769102,
+     "calves_gastroc": 0.0,
+     "calves_soleus": 0.0,
+     "lats": 1.468667,
+     "upper_back": 1.014073,
+     "upper_traps": 0.0,
+     "lower_back": 1.130639,
+     "chest_upper": 0.0,
+     "chest_mid_lower": 0.0,
+     "delt_front": 0.0,
+     "delt_side": 0.0,
+     "delt_rear": 1.014073,
+     "biceps": 1.778689,
+     "brachialis": 1.778689,
+     "triceps_long": 0.0,
+     "triceps_lateral_medial": 0.0,
+     "forearms": 1.214294,
+     "abs": 0.0,
+     "obliques": 0.0
+    },
+    "peak": {
+     "quads": 2.124386,
+     "hamstrings": 0.0,
+     "glute_max": 2.124386,
+     "glute_med": 0.939733,
+     "adductors": 1.769102,
+     "calves_gastroc": 0.0,
+     "calves_soleus": 0.0,
+     "lats": 1.468667,
+     "upper_back": 1.031262,
+     "upper_traps": 0.0,
+     "lower_back": 1.152056,
+     "chest_upper": 0.0,
+     "chest_mid_lower": 0.0,
+     "delt_front": 0.0,
+     "delt_side": 0.0,
+     "delt_rear": 1.031262,
+     "biceps": 1.780097,
+     "brachialis": 1.780097,
+     "triceps_long": 0.0,
+     "triceps_lateral_medial": 0.0,
+     "forearms": 1.235363,
+     "abs": 0.0,
+     "obliques": 0.0
+    },
+    "exp": {
+     "quads": 40,
+     "hamstrings": 0,
+     "glute_max": 40,
+     "glute_med": 8,
+     "adductors": 28,
+     "calves_gastroc": 0,
+     "calves_soleus": 0,
+     "lats": 23,
+     "upper_back": 11,
+     "upper_traps": 0,
+     "lower_back": 12,
+     "chest_upper": 0,
+     "chest_mid_lower": 0,
+     "delt_front": 0,
+     "delt_side": 0,
+     "delt_rear": 11,
+     "biceps": 32,
+     "brachialis": 32,
+     "triceps_long": 0,
+     "triceps_lateral_medial": 0,
+     "forearms": 16,
+     "abs": 0,
+     "obliques": 0
+    },
+    "groupExp": {
+     "legs": 116,
+     "arms": 80,
+     "chest": 0,
+     "back": 46,
+     "shoulders": 11,
+     "core": 0
+    },
+    "groupCondition": {
+     "legs": 1.35997,
+     "arms": 0.8654,
+     "chest": 0.0,
+     "back": 1.050211,
+     "shoulders": 0.304222,
+     "core": 0.0
+    },
+    "lastDay": {
+     "date": "2026-04-22",
+     "sets": {
+      "quads": 1.978899,
+      "glute_max": 1.978899,
+      "glute_med": 0.39578,
+      "adductors": 1.385229,
+      "lats": 1.0,
+      "upper_back": 0.5,
+      "lower_back": 0.59367,
+      "delt_rear": 0.5,
+      "biceps": 0.5,
+      "brachialis": 0.5,
+      "forearms": 0.25
+     },
+     "exp": {
+      "quads": 20,
+      "glute_max": 20,
+      "glute_med": 4,
+      "adductors": 14,
+      "lats": 13,
+      "upper_back": 6,
+      "lower_back": 6,
+      "delt_rear": 6,
+      "biceps": 6,
+      "brachialis": 6,
+      "forearms": 3
+     },
+     "detail": [
+      {
+       "exercise": "barbell_back_squat",
+       "key": "barbell_back_squat",
+       "referenceE1rm": 110.833333,
+       "todayE1rm": 110.833333,
+       "effort": [
+        1.0
+       ],
+       "strengthFactor": 0.978899,
+       "pr": false
+      },
+      {
+       "exercise": "barbell_back_squat",
+       "key": "barbell_back_squat#bw",
+       "referenceE1rm": 102.666667,
+       "todayE1rm": 102.666667,
+       "effort": [
+        1.0
+       ],
+       "strengthFactor": 1.0,
+       "pr": false
+      },
+      {
+       "exercise": "assisted_pull_up",
+       "key": "assisted_pull_up",
+       "referenceE1rm": 65.233333,
+       "todayE1rm": 65.233333,
+       "effort": [
+        1.0
+       ],
+       "strengthFactor": 1.0,
+       "pr": true
+      }
+     ],
+     "conditionChange": {
+      "quads": 1.060359,
+      "glute_max": 1.060359,
+      "glute_med": 0.475752,
+      "adductors": 0.89542,
+      "lats": 0.757603,
+      "upper_back": 0.53423,
+      "lower_back": 0.583241,
+      "delt_rear": 0.53423,
+      "biceps": 0.532802,
+      "brachialis": 0.532802,
+      "forearms": 0.381814
+     }
+    }
+   }
+  },
+  {
+   "name": "very strong lifter hits the starting limit",
+   "profile": {
+    "sex": "male",
+    "heightCm": 180,
+    "bodyweights": [
+     [
+      "2026-01-05",
+      80
+     ]
+    ],
+    "startDate": "2026-01-05",
+    "seed": {
+     "months": 240,
+     "sessionsPerWeek": {
+      "legs": 3
+     },
+     "bestLifts": [
+      {
+       "exercise": "barbell_back_squat",
+       "weight": 230,
+       "reps": 1
+      }
+     ]
+    }
+   },
+   "workouts": [],
+   "today": "2026-01-10",
+   "expected": {
+    "condition": {
+     "quads": 85.0,
+     "hamstrings": 85.0,
+     "glute_max": 85.0,
+     "glute_med": 85.0,
+     "adductors": 85.0,
+     "calves_gastroc": 85.0,
+     "calves_soleus": 85.0,
+     "lats": 0.0,
+     "upper_back": 0.0,
+     "upper_traps": 0.0,
+     "lower_back": 0.0,
+     "chest_upper": 0.0,
+     "chest_mid_lower": 0.0,
+     "delt_front": 0.0,
+     "delt_side": 0.0,
+     "delt_rear": 0.0,
+     "biceps": 0.0,
+     "brachialis": 0.0,
+     "triceps_long": 0.0,
+     "triceps_lateral_medial": 0.0,
+     "forearms": 0.0,
+     "abs": 0.0,
+     "obliques": 0.0
+    },
+    "peak": {
+     "quads": 85.0,
+     "hamstrings": 85.0,
+     "glute_max": 85.0,
+     "glute_med": 85.0,
+     "adductors": 85.0,
+     "calves_gastroc": 85.0,
+     "calves_soleus": 85.0,
+     "lats": 0.0,
+     "upper_back": 0.0,
+     "upper_traps": 0.0,
+     "lower_back": 0.0,
+     "chest_upper": 0.0,
+     "chest_mid_lower": 0.0,
+     "delt_front": 0.0,
+     "delt_side": 0.0,
+     "delt_rear": 0.0,
+     "biceps": 0.0,
+     "brachialis": 0.0,
+     "triceps_long": 0.0,
+     "triceps_lateral_medial": 0.0,
+     "forearms": 0.0,
+     "abs": 0.0,
+     "obliques": 0.0
+    },
+    "exp": {
+     "quads": 0,
+     "hamstrings": 0,
+     "glute_max": 0,
+     "glute_med": 0,
+     "adductors": 0,
+     "calves_gastroc": 0,
+     "calves_soleus": 0,
+     "lats": 0,
+     "upper_back": 0,
+     "upper_traps": 0,
+     "lower_back": 0,
+     "chest_upper": 0,
+     "chest_mid_lower": 0,
+     "delt_front": 0,
+     "delt_side": 0,
+     "delt_rear": 0,
+     "biceps": 0,
+     "brachialis": 0,
+     "triceps_long": 0,
+     "triceps_lateral_medial": 0,
+     "forearms": 0,
+     "abs": 0,
+     "obliques": 0
+    },
+    "groupExp": {
+     "legs": 0,
+     "arms": 0,
+     "chest": 0,
+     "back": 0,
+     "shoulders": 0,
+     "core": 0
+    },
+    "groupCondition": {
+     "legs": 85.0,
+     "arms": 0.0,
+     "chest": 0.0,
+     "back": 0.0,
+     "shoulders": 0.0,
+     "core": 0.0
+    },
+    "lastDay": null
+   }
+  },
+  {
+   "name": "already trains, nothing logged for 5 weeks",
+   "profile": {
+    "sex": "male",
+    "heightCm": 165,
+    "bodyweights": [
+     [
+      "2026-01-05",
+      65
+     ]
+    ],
+    "startDate": "2026-01-05",
+    "seed": {
+     "months": 18,
+     "sessionsPerWeek": {
+      "legs": 1,
+      "back": 1,
+      "arms": 1
+     },
+     "bestLifts": [
+      {
+       "exercise": "barbell_back_squat",
+       "weight": 100,
+       "reps": 5
+      },
+      {
+       "exercise": "barbell_deadlift",
+       "weight": 120,
+       "reps": 5
+      }
+     ]
+    }
+   },
+   "workouts": [],
+   "today": "2026-02-08",
+   "expected": {
+    "condition": {
+     "quads": 37.37148,
+     "hamstrings": 37.971174,
+     "glute_max": 37.807714,
+     "glute_med": 37.971174,
+     "adductors": 37.37148,
+     "calves_gastroc": 37.971174,
+     "calves_soleus": 37.971174,
+     "lats": 37.971174,
+     "upper_back": 37.971174,
+     "upper_traps": 37.971174,
+     "lower_back": 38.243947,
+     "chest_upper": 0.0,
+     "chest_mid_lower": 0.0,
+     "delt_front": 0.0,
+     "delt_side": 0.0,
+     "delt_rear": 0.0,
+     "biceps": 37.971174,
+     "brachialis": 37.971174,
+     "triceps_long": 37.971174,
+     "triceps_lateral_medial": 37.971174,
+     "forearms": 37.971174,
+     "abs": 0.0,
+     "obliques": 0.0
+    },
+    "peak": {
+     "quads": 52.577323,
+     "hamstrings": 53.421021,
+     "glute_max": 53.191052,
+     "glute_med": 53.421021,
+     "adductors": 52.577323,
+     "calves_gastroc": 53.421021,
+     "calves_soleus": 53.421021,
+     "lats": 53.421021,
+     "upper_back": 53.421021,
+     "upper_traps": 53.421021,
+     "lower_back": 53.804782,
+     "chest_upper": 0.0,
+     "chest_mid_lower": 0.0,
+     "delt_front": 0.0,
+     "delt_side": 0.0,
+     "delt_rear": 0.0,
+     "biceps": 53.421021,
+     "brachialis": 53.421021,
+     "triceps_long": 53.421021,
+     "triceps_lateral_medial": 53.421021,
+     "forearms": 53.421021,
+     "abs": 0.0,
+     "obliques": 0.0
+    },
+    "exp": {
+     "quads": 0,
+     "hamstrings": 0,
+     "glute_max": 0,
+     "glute_med": 0,
+     "adductors": 0,
+     "calves_gastroc": 0,
+     "calves_soleus": 0,
+     "lats": 0,
+     "upper_back": 0,
+     "upper_traps": 0,
+     "lower_back": 0,
+     "chest_upper": 0,
+     "chest_mid_lower": 0,
+     "delt_front": 0,
+     "delt_side": 0,
+     "delt_rear": 0,
+     "biceps": 0,
+     "brachialis": 0,
+     "triceps_long": 0,
+     "triceps_lateral_medial": 0,
+     "forearms": 0,
+     "abs": 0,
+     "obliques": 0
+    },
+    "groupExp": {
+     "legs": 0,
+     "arms": 0,
+     "chest": 0,
+     "back": 0,
+     "shoulders": 0,
+     "core": 0
+    },
+    "groupCondition": {
+     "legs": 37.676251,
+     "arms": 37.971174,
+     "chest": 0.0,
+     "back": 38.039367,
+     "shoulders": 0.0,
+     "core": 0.0
+    },
+    "lastDay": null
+   }
+  },
+  {
+   "name": "already trains, weekly back day",
+   "profile": {
+    "sex": "male",
+    "heightCm": 165,
+    "bodyweights": [
+     [
+      "2026-01-05",
+      65
+     ]
+    ],
+    "startDate": "2026-01-05",
+    "seed": {
+     "months": 18,
+     "sessionsPerWeek": {
+      "legs": 1,
+      "back": 1,
+      "arms": 1
+     },
+     "bestLifts": [
+      {
+       "exercise": "barbell_back_squat",
+       "weight": 100,
+       "reps": 5
+      },
+      {
+       "exercise": "barbell_deadlift",
+       "weight": 120,
+       "reps": 5
+      }
+     ]
+    }
+   },
+   "workouts": [
+    {
+     "date": "2026-01-05",
+     "entries": [
+      {
+       "exercise": "lat_pulldown",
+       "sets": [
+        [
+         50,
+         10
+        ],
+        [
+         50,
+         10
+        ],
+        [
+         50,
+         10
+        ],
+        [
+         50,
+         10
+        ]
+       ]
+      },
+      {
+       "exercise": "barbell_deadlift",
+       "sets": [
+        [
+         110.0,
+         5
+        ],
+        [
+         110.0,
+         5
+        ],
+        [
+         110.0,
+         5
+        ]
+       ]
+      },
+      {
+       "exercise": "barbell_skull_crusher",
+       "sets": [
+        [
+         25,
+         10
+        ],
+        [
+         25,
+         10
+        ],
+        [
+         25,
+         10
+        ]
+       ]
+      },
+      {
+       "exercise": "single_arm_cable_pushdown",
+       "sets": [
+        [
+         12,
+         12
+        ],
+        [
+         12,
+         12
+        ],
+        [
+         12,
+         12
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-01-12",
+     "entries": [
+      {
+       "exercise": "lat_pulldown",
+       "sets": [
+        [
+         51,
+         10
+        ],
+        [
+         51,
+         10
+        ],
+        [
+         51,
+         10
+        ],
+        [
+         51,
+         10
+        ]
+       ]
+      },
+      {
+       "exercise": "barbell_deadlift",
+       "sets": [
+        [
+         112.5,
+         5
+        ],
+        [
+         112.5,
+         5
+        ],
+        [
+         112.5,
+         5
+        ]
+       ]
+      },
+      {
+       "exercise": "barbell_skull_crusher",
+       "sets": [
+        [
+         25,
+         10
+        ],
+        [
+         25,
+         10
+        ],
+        [
+         25,
+         10
+        ]
+       ]
+      },
+      {
+       "exercise": "single_arm_cable_pushdown",
+       "sets": [
+        [
+         12,
+         12
+        ],
+        [
+         12,
+         12
+        ],
+        [
+         12,
+         12
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-01-19",
+     "entries": [
+      {
+       "exercise": "lat_pulldown",
+       "sets": [
+        [
+         52,
+         10
+        ],
+        [
+         52,
+         10
+        ],
+        [
+         52,
+         10
+        ],
+        [
+         52,
+         10
+        ]
+       ]
+      },
+      {
+       "exercise": "barbell_deadlift",
+       "sets": [
+        [
+         115.0,
+         5
+        ],
+        [
+         115.0,
+         5
+        ],
+        [
+         115.0,
+         5
+        ]
+       ]
+      },
+      {
+       "exercise": "barbell_skull_crusher",
+       "sets": [
+        [
+         25,
+         10
+        ],
+        [
+         25,
+         10
+        ],
+        [
+         25,
+         10
+        ]
+       ]
+      },
+      {
+       "exercise": "single_arm_cable_pushdown",
+       "sets": [
+        [
+         12,
+         12
+        ],
+        [
+         12,
+         12
+        ],
+        [
+         12,
+         12
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-01-26",
+     "entries": [
+      {
+       "exercise": "lat_pulldown",
+       "sets": [
+        [
+         53,
+         10
+        ],
+        [
+         53,
+         10
+        ],
+        [
+         53,
+         10
+        ],
+        [
+         53,
+         10
+        ]
+       ]
+      },
+      {
+       "exercise": "barbell_deadlift",
+       "sets": [
+        [
+         117.5,
+         5
+        ],
+        [
+         117.5,
+         5
+        ],
+        [
+         117.5,
+         5
+        ]
+       ]
+      },
+      {
+       "exercise": "barbell_skull_crusher",
+       "sets": [
+        [
+         25,
+         10
+        ],
+        [
+         25,
+         10
+        ],
+        [
+         25,
+         10
+        ]
+       ]
+      },
+      {
+       "exercise": "single_arm_cable_pushdown",
+       "sets": [
+        [
+         12,
+         12
+        ],
+        [
+         12,
+         12
+        ],
+        [
+         12,
+         12
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "today": "2026-01-29",
+   "expected": {
+    "condition": {
+     "quads": 53.445067,
+     "hamstrings": 54.258369,
+     "glute_max": 54.380174,
+     "glute_med": 44.532389,
+     "adductors": 53.445067,
+     "calves_gastroc": 44.532389,
+     "calves_soleus": 44.532389,
+     "lats": 54.891633,
+     "upper_back": 54.688741,
+     "upper_traps": 54.258369,
+     "lower_back": 54.963218,
+     "chest_upper": 0.0,
+     "chest_mid_lower": 0.0,
+     "delt_front": 0.0,
+     "delt_side": 0.0,
+     "delt_rear": 3.10607,
+     "biceps": 54.382854,
+     "brachialis": 54.382854,
+     "triceps_long": 54.941913,
+     "triceps_lateral_medial": 54.758722,
+     "forearms": 54.612191,
+     "abs": 0.0,
+     "obliques": 0.0
+    },
+    "peak": {
+     "quads": 53.445067,
+     "hamstrings": 54.258369,
+     "glute_max": 54.380174,
+     "glute_med": 53.421021,
+     "adductors": 53.445067,
+     "calves_gastroc": 53.421021,
+     "calves_soleus": 53.421021,
+     "lats": 54.891633,
+     "upper_back": 54.688741,
+     "upper_traps": 54.258369,
+     "lower_back": 54.963218,
+     "chest_upper": 0.0,
+     "chest_mid_lower": 0.0,
+     "delt_front": 0.0,
+     "delt_side": 0.0,
+     "delt_rear": 3.107718,
+     "biceps": 54.382854,
+     "brachialis": 54.382854,
+     "triceps_long": 54.941913,
+     "triceps_lateral_medial": 54.758722,
+     "forearms": 54.612191,
+     "abs": 0.0,
+     "obliques": 0.0
+    },
+    "exp": {
+     "quads": 63,
+     "hamstrings": 63,
+     "glute_max": 127,
+     "glute_med": 0,
+     "adductors": 63,
+     "calves_gastroc": 0,
+     "calves_soleus": 0,
+     "lats": 197,
+     "upper_back": 146,
+     "upper_traps": 63,
+     "lower_back": 127,
+     "chest_upper": 0,
+     "chest_mid_lower": 0,
+     "delt_front": 0,
+     "delt_side": 0,
+     "delt_rear": 42,
+     "biceps": 83,
+     "brachialis": 83,
+     "triceps_long": 200,
+     "triceps_lateral_medial": 156,
+     "forearms": 127,
+     "abs": 0,
+     "obliques": 0
+    },
+    "groupExp": {
+     "legs": 316,
+     "arms": 649,
+     "chest": 0,
+     "back": 533,
+     "shoulders": 42,
+     "core": 0
+    },
+    "groupCondition": {
+     "legs": 51.978463,
+     "arms": 54.6345,
+     "chest": 0.0,
+     "back": 54.763817,
+     "shoulders": 0.931821,
+     "core": 0.0
+    },
+    "lastDay": {
+     "date": "2026-01-26",
+     "sets": {
+      "quads": 1.505633,
+      "hamstrings": 1.505633,
+      "glute_max": 3.011266,
+      "adductors": 1.505633,
+      "lats": 4.726978,
+      "upper_back": 3.492714,
+      "upper_traps": 1.505633,
+      "lower_back": 3.011266,
+      "delt_rear": 0.99354,
+      "biceps": 1.987081,
+      "brachialis": 1.987081,
+      "triceps_long": 5.039199,
+      "triceps_lateral_medial": 3.874712,
+      "forearms": 3.074026
+     },
+     "exp": {
+      "quads": 16,
+      "hamstrings": 16,
+      "glute_max": 33,
+      "adductors": 16,
+      "lats": 50,
+      "upper_back": 37,
+      "upper_traps": 16,
+      "lower_back": 33,
+      "delt_rear": 11,
+      "biceps": 21,
+      "brachialis": 21,
+      "triceps_long": 50,
+      "triceps_lateral_medial": 39,
+      "forearms": 33
+     },
+     "detail": [
+      {
+       "exercise": "lat_pulldown",
+       "key": "lat_pulldown",
+       "referenceE1rm": 70.666667,
+       "todayE1rm": 70.666667,
+       "effort": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ],
+       "strengthFactor": 0.99354,
+       "pr": true
+      },
+      {
+       "exercise": "barbell_deadlift",
+       "key": "barbell_deadlift",
+       "referenceE1rm": 137.083333,
+       "todayE1rm": 137.083333,
+       "effort": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "strengthFactor": 1.003755,
+       "pr": true
+      },
+      {
+       "exercise": "barbell_skull_crusher",
+       "key": "barbell_skull_crusher",
+       "referenceE1rm": 33.333333,
+       "todayE1rm": 33.333333,
+       "effort": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "strengthFactor": 0.970406,
+       "pr": false
+      },
+      {
+       "exercise": "single_arm_cable_pushdown",
+       "key": "single_arm_cable_pushdown",
+       "referenceE1rm": 16.8,
+       "todayE1rm": 16.8,
+       "effort": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "strengthFactor": 0.94577,
+       "pr": false
+      }
+     ],
+     "conditionChange": {
+      "quads": 0.214823,
+      "hamstrings": 0.207349,
+      "glute_max": 0.292772,
+      "adductors": 0.214823,
+      "lats": 0.359746,
+      "upper_back": 0.311338,
+      "upper_traps": 0.207349,
+      "lower_back": 0.285289,
+      "delt_rear": 0.761366,
+      "biceps": 0.237225,
+      "brachialis": 0.237225,
+      "triceps_long": 0.370796,
+      "triceps_lateral_medial": 0.327144,
+      "forearms": 0.292825
+     }
+    }
+   }
+  }
+ ]
+}
